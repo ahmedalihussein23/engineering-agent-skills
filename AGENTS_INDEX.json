@@ -6,7 +6,15 @@
       "description": "Review frontend motion and interaction code for accessibility, performance, responsiveness, and lifecycle risks. Use for code review; do not use it to implement changes or claim browser-tested behavior.",
       "path": ".github/agents/web-motion-reviewer.agent.md",
       "target": "github-copilot",
-      "tools": "[read, search]"
+      "tools": "[read, search]",
+      "repository": "https://github.com/ahmedalihussein23/web-motion-reviewer-agent",
+      "status": "public; local format checks passed; target runtime not tested",
+      "targets": [
+        "Claude Code",
+        "Codex",
+        "GitHub Copilot"
+      ]
     }
   ]
 }
+
