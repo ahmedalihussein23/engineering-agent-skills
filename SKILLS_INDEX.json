@@ -5,25 +5,34 @@
       "name": "dataset-quality",
       "description": "Profile a local CSV for schema shape, missing cells, duplicate rows, constant columns, and numeric ranges without printing example records. Use before exploratory analysis or baseline modeling when the dataset is authorized for local inspection.",
       "path": "skills/dataset-quality",
-      "status": "prototype"
+      "status": "public; local tests and public Agent Skills CLI install passed",
+      "repository": "https://github.com/ahmedalihussein23/dataset-quality-skill",
+      "install_command": "npx skills add ahmedalihussein23/dataset-quality-skill --skill dataset-quality --agent codex --copy --yes"
     },
     {
       "name": "release-preflight",
       "description": "Check a repository for basic release evidence such as README, tests, changelog, license, CI, and a small set of obvious credential patterns. Use before preparing a software release; interpret results as a checklist, never as a security certification.",
       "path": "skills/release-preflight",
-      "status": "prototype"
+      "status": "public; local tests and public Agent Skills CLI install passed",
+      "repository": "https://github.com/ahmedalihussein23/release-preflight-skill",
+      "install_command": "npx skills add ahmedalihussein23/release-preflight-skill --skill release-preflight --agent codex --copy --yes"
     },
     {
       "name": "repository-map",
       "description": "Create a bounded, privacy-conscious inventory of a software repository's files, languages, and common entry points without reading or executing source files. Use when an agent needs an initial repository map before a targeted code task or review.",
       "path": "skills/repository-map",
-      "status": "prototype"
+      "status": "public; local tests and public Agent Skills CLI install passed",
+      "repository": "https://github.com/ahmedalihussein23/repository-map-skill",
+      "install_command": "npx skills add ahmedalihussein23/repository-map-skill --skill repository-map --agent codex --copy --yes"
     },
     {
       "name": "web-motion-source-audit",
       "description": "Run a bounded static scan over CSS files for common web-motion source patterns such as layout-property animation, broad transitions, persistent will-change, and missing reduced-motion rules. Use as an initial source review; it does not render pages or prove accessibility or performance.",
       "path": "skills/web-motion-source-audit",
-      "status": "prototype"
+      "status": "public; local tests and public Agent Skills CLI install passed",
+      "repository": "https://github.com/ahmedalihussein23/web-motion-source-audit-skill",
+      "install_command": "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes"
     }
   ]
 }
+
