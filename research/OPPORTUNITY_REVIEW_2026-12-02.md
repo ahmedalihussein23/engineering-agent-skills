@@ -68,3 +68,8 @@ These are focused discovery checks, not evidence of install volume or market siz
 ### Selection outcome
 
 No independent product passed the differentiation gate in this scan. Keep the current inventory at five verified public products, continue searching other frontend subdomains, and require an executable, non-overlapping test before publishing a new product.
+
+
+### Lenis / GSAP cinematic scroll systems
+
+**Decision: do not publish another general smooth-scroll or cinematic scroll Skill.** Search found [MengTo/Skills: cinematic-scroll-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md) with GSAP, ScrollTrigger, Lenis, and reduced-motion handling, and [deepakkapse/DesignSkills: cinematic-gsap-lenis-motion-system](https://github.com/deepakkapse/DesignSkills/blob/main/agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md) focused on the same integration. These are direct overlaps with a Lenis/GSAP implementation candidate. The search did not provide reliable adoption metrics or establish a distinct unmet need.
