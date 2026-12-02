@@ -73,3 +73,20 @@ No independent product passed the differentiation gate in this scan. Keep the cu
 ### Lenis / GSAP cinematic scroll systems
 
 **Decision: do not publish another general smooth-scroll or cinematic scroll Skill.** Search found [MengTo/Skills: cinematic-scroll-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md) with GSAP, ScrollTrigger, Lenis, and reduced-motion handling, and [deepakkapse/DesignSkills: cinematic-gsap-lenis-motion-system](https://github.com/deepakkapse/DesignSkills/blob/main/agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md) focused on the same integration. These are direct overlaps with a Lenis/GSAP implementation candidate. The search did not provide reliable adoption metrics or establish a distinct unmet need.
+
+
+## Additional candidate screens — 2026-12-03 (continued)
+
+### Figma motion-to-code
+
+**Decision: no general Figma motion implementation Skill.** Figma's own [figma-implement-motion](https://github.com/figma/mcp-server-guide/tree/main/skills/figma-implement-motion) explicitly handles translating Figma motion into runnable CSS or framework code; the same repository includes a video interaction mapper. A new general converter would overlap first-party tooling.
+
+### WebXR and spatial UI
+
+**Decision: no generic WebXR authoring Skill.** Meta's [agentic-tools WebXR Skill](https://github.com/meta-quest/agentic-tools/tree/main/skills/hz-iwsdk-webxr) covers IWSDK setup, Three.js, spatial UI, XR inputs, and a development loop. Google's [three-live LLM guide](https://github.com/google/three-live/blob/main/docs/llm-guide.md) also documents authoring 3D/XR scenes. A new broad WebXR agent Skill would need a narrower unserved target.
+
+### Solar layout and solar-data analysis
+
+**Decision: do not publish a generic solar-layout optimizer or NASA POWER analysis Skill from this scan.** Search surfaced existing implementations including [funkybooboo/sunfarm](https://github.com/funkybooboo/sunfarm), [AppGambitStudio/solar-panel-sim](https://github.com/AppGambitStudio/solar-panel-sim), and [juliagsch/SunPlace](https://github.com/juliagsch/SunPlace), plus NASA POWER and solar-potential Skills in public skill repositories. These establish functional overlap, but this brief search did not assess their accuracy, licenses, or adoption. It also did not identify a specific gap that could be tested, so no replacement was started.
+
+These screens are qualitative discovery only. No star, install, or user-demand statistics were used to rank them.
