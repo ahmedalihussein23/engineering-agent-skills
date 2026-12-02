@@ -8,12 +8,7 @@
       "target": "github-copilot",
       "tools": "[read, search]",
       "repository": "https://github.com/ahmedalihussein23/web-motion-reviewer-agent",
-      "status": "public; local format checks passed; target runtime not tested",
-      "targets": [
-        "Claude Code",
-        "Codex",
-        "GitHub Copilot"
-      ]
+      "status": "public; format checks passed; target runtimes untested"
     }
   ]
 }
