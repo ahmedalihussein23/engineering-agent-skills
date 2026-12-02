@@ -2,7 +2,10 @@
 
 Small, inspectable workflows for coding and research agents. This is an individual open-source project by Ahmed Ali Hussein Al-Janabi, a Computer Engineering undergraduate at Dijlah University. It is not a company, university lab, or formal research group.
 
-Browse the current, searchable catalog: https://ahmedalihussein23.github.io/engineering-agent-skills/\n\nCurrent verified portfolio count and checks: [STATE.json](STATE.json). Recent candidate review: [opportunity review](research/OPPORTUNITY_REVIEW_2026-12-02.md).\n
+Browse the current, searchable catalog: https://ahmedalihussein23.github.io/engineering-agent-skills/
+
+Current verified portfolio count and checks: [STATE.json](STATE.json). Recent candidate review: [opportunity review](research/OPPORTUNITY_REVIEW_2026-12-02.md).
+
 ## Skills
 
 | Skill | Purpose | Independent repository | Status |
