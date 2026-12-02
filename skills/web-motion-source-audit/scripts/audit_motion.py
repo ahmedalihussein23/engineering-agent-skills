@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Flag a few review-worthy web-motion patterns in CSS without executing code."""
+from __future__ import annotations
 import argparse
 import json
 import re
