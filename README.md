@@ -9,6 +9,7 @@ Small, inspectable workflows for coding and research agents. This is an individu
 | [`repository-map`](skills/repository-map/) | Produce a bounded file inventory without reading source contents or executing project code | Prototype; unit tested |
 | [`dataset-quality`](skills/dataset-quality/) | Summarize CSV schema and common integrity issues without printing row values | Prototype; unit tested |
 | [`release-preflight`](skills/release-preflight/) | Check basic release evidence and scan for a small set of obvious secret patterns | Prototype; unit tested |
+| [`web-motion-source-audit`](skills/web-motion-source-audit/) | Scan CSS for a few motion patterns that merit human review | Prototype; unit tested |
 
 These are review aids, not production guarantees. Read the skill instructions and scripts before use. The CSV profiler does not detect target leakage. The release scan can miss secrets and produce false positives; a clean report does not certify a repository as safe.
 
@@ -24,6 +25,7 @@ python scripts/validate_skills.py
 python skills/repository-map/scripts/repo_map.py --root .
 python skills/dataset-quality/scripts/profile_csv.py path/to/data.csv
 python skills/release-preflight/scripts/release_preflight.py .
+python skills/web-motion-source-audit/scripts/audit_motion.py path/to/css
 ```
 
 Install the skill collection with the Agent Skills CLI:

@@ -20,6 +20,7 @@ release = load("release_preflight", "skills/release-preflight/scripts/release_pr
 skill_validator = load("validate_skills", "scripts/validate_skills.py")
 agent_validator = load("validate_agents", "scripts/validate_agents.py")
 index_builder = load("build_indexes", "scripts/build_indexes.py")
+motion_audit = load("audit_motion", "skills/web-motion-source-audit/scripts/audit_motion.py")
 
 
 class RepositoryMapTests(unittest.TestCase):
@@ -118,10 +119,31 @@ class AgentAndIndexTests(unittest.TestCase):
 
     def test_indexes_match_current_products(self):
         skills, agents = index_builder.build(ROOT)
-        self.assertEqual(len(skills["products"]), 3)
+        self.assertEqual(len(skills["products"]), 4)
         self.assertEqual([item["name"] for item in agents["products"]], ["web-motion-reviewer"])
         self.assertEqual(json.loads((ROOT / "SKILLS_INDEX.json").read_text()), skills)
         self.assertEqual(json.loads((ROOT / "AGENTS_INDEX.json").read_text()), agents)
+
+
+class MotionAuditTests(unittest.TestCase):
+    def test_flags_layout_animation_broad_transition_and_motion_hints(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "site.css").write_text("@keyframes move { from { top: 0; } to { top: 10px; } }\n.card { transition: all 200ms; will-change: all; animation: move 1s; }\n")
+            result = motion_audit.audit(root)
+            rules = {finding["rule"] for finding in result["findings"]}
+            self.assertIn("layout-property-in-animation", rules)
+            self.assertIn("broad-transition", rules)
+            self.assertIn("will-change-all", rules)
+            self.assertIn("missing-reduced-motion-rule", rules)
+            self.assertFalse(result["browser_checks_performed"])
+
+    def test_reduced_motion_rule_suppresses_file_level_prompt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "site.css").write_text(".card { transition: opacity .2s; }\n@media (prefers-reduced-motion: reduce) { .card { transition: none; } }")
+            rules = {finding["rule"] for finding in motion_audit.audit(root)["findings"]}
+            self.assertNotIn("missing-reduced-motion-rule", rules)
 
 
 if __name__ == "__main__":

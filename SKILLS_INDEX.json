@@ -18,6 +18,12 @@
       "description": "Create a bounded, privacy-conscious inventory of a software repository's files, languages, and common entry points without reading or executing source files. Use when an agent needs an initial repository map before a targeted code task or review.",
       "path": "skills/repository-map",
       "status": "prototype"
+    },
+    {
+      "name": "web-motion-source-audit",
+      "description": "Run a bounded static scan over CSS files for common web-motion source patterns such as layout-property animation, broad transitions, persistent will-change, and missing reduced-motion rules. Use as an initial source review; it does not render pages or prove accessibility or performance.",
+      "path": "skills/web-motion-source-audit",
+      "status": "prototype"
     }
   ]
 }
