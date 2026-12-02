@@ -1,0 +1,7 @@
+/* Synthetic fixture for the live example; not a production site. */
+.card { transition: all 250ms ease; will-change: all; }
+@keyframes enter {
+  from { top: 24px; opacity: 0; }
+  to { top: 0; opacity: 1; }
+}
+.hero { animation: enter 600ms ease-out; }
