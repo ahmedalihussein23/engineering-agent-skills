@@ -35,3 +35,15 @@ These are direct overlaps with a generic asset-budget or performance-audit produ
 ## Next selection rule
 
 Do not expand into either candidate area unless a later scan finds a bounded use case not already served, along with an executable test that demonstrates the difference.
+
+
+## Candidate: browser-executed web-motion QA Skill
+
+**Decision: do not publish a second motion-audit product.** A current direct competitor already combines a CLI, library, and Claude Code Skill and measures a running page in Chromium. Its documented checks include interaction feedback, transitions and frame timing, interrupted animations, and broken `prefers-reduced-motion`; its README warns that real pointer/scroll events can trigger application handlers and recommends throwaway or staging environments. That scope substantially overlaps the proposed Playwright runtime-audit idea.
+
+- [NahuelMosse/motion-audit](https://github.com/NahuelMosse/motion-audit) — MIT-licensed CLI/library; README requires Node 22.12+ and Playwright 1.59+ with Chromium.
+- [NahuelMosse Agent Skill listing](https://skillsmp.com/creators/nahuelmosse/nahuelmosse/claude-skills-motion-audit) — describes the companion Skill and its reduced-motion/runtime use cases. Its displayed repository-star count is not an install count.
+- [Playwright reducedMotion option](https://github.com/microsoft/playwright/blob/main/docs/src/test-use-options-js.md) — official test configuration can emulate `reduce` and `no-preference`.
+- [Google Chrome scrollytelling guidance](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md) — covers feature detection/fallbacks and motion preferences for scroll-driven animation.
+
+The potential differentiator—an isolated, non-interactive reduced-motion regression harness—was not demonstrated to be missing from the competitor's wider runtime checks. No demand evidence or controlled comparison established an unmet use case. The current static CSS source-audit Skill remains deliberately narrower and explicitly does not claim browser execution. This candidate is therefore rejected until a reproducible gap and test demonstrate a distinct benefit.
