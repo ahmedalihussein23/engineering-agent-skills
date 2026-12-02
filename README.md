@@ -1,0 +1,51 @@
+# Engineering Agent Skills
+
+Small, inspectable workflows for coding and research agents. This is an individual open-source project by Ahmed Ali Hussein Al-Janabi, a Computer Engineering undergraduate at Dijlah University. It is not a company, university lab, or formal research group.
+
+## Skills
+
+| Skill | Purpose | Status |
+|---|---|---|
+| [`repository-map`](skills/repository-map/) | Produce a bounded file inventory without reading source contents or executing project code | Prototype; unit tested |
+| [`dataset-quality`](skills/dataset-quality/) | Summarize CSV schema and common integrity issues without printing row values | Prototype; unit tested |
+| [`release-preflight`](skills/release-preflight/) | Check basic release evidence and scan for a small set of obvious secret patterns | Prototype; unit tested |
+
+These are review aids, not production guarantees. Read the skill instructions and scripts before use. The CSV profiler does not detect target leakage. The release scan can miss secrets and produce false positives; a clean report does not certify a repository as safe.
+
+## Requirements and use
+
+The scripts use only the Python standard library. Python 3.9 or newer is recommended.
+
+Run from the repository root:
+
+```bash
+python -m unittest discover -s tests -v
+python scripts/validate_skills.py
+python skills/repository-map/scripts/repo_map.py --root .
+python skills/dataset-quality/scripts/profile_csv.py path/to/data.csv
+python skills/release-preflight/scripts/release_preflight.py --root .
+```
+
+See each skill's `SKILL.md` for supported arguments, safe-use notes, and limitations.
+
+## Compatibility and evaluation
+
+The skill folders follow the open Agent Skills metadata and directory pattern. Execution and discovery have not been tested in Codex, Claude Code, GitHub Copilot, VS Code, or other specific clients; no client compatibility claim is made. No performance, token-saving, or comparative benchmark results are claimed.
+
+Functional checks are documented in [`research/SKILL_TEST_RESULTS.md`](research/SKILL_TEST_RESULTS.md).
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Do not submit credentials, private datasets, conversation logs, or personal documents.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Maintainer
+
+Ahmed Ali Hussein Al-Janabi — Computer Engineering undergraduate, Dijlah University (expected graduation 2027).
+
+- GitHub: <https://github.com/ahmedalihussein23>
+- Kaggle: <https://www.kaggle.com/ahmedalihusseinx>
+- LinkedIn: <https://www.linkedin.com/in/ahmed-ali-hussein-al-janabi-b6b057334/>
