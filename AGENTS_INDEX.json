@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "name": "web-motion-reviewer",
+      "description": "Review frontend motion and interaction code for accessibility, performance, responsiveness, and lifecycle risks. Use for code review; do not use it to implement changes or claim browser-tested behavior.",
+      "path": ".github/agents/web-motion-reviewer.agent.md",
+      "target": "github-copilot",
+      "tools": "[read, search]"
+    }
+  ]
+}

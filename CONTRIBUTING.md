@@ -6,8 +6,8 @@ Before opening a change:
 
 1. Read the relevant `SKILL.md` and script.
 2. Keep instructions concise and link to supporting material only when needed.
-3. Run `python scripts/validate_skills.py` and `python -m unittest discover -s tests -v`.
+3. Run `python scripts/validate_skills.py`, `python scripts/validate_agents.py`, `python scripts/build_indexes.py --check`, and `python -m unittest discover -s tests -v`.
 4. Report which checks ran and which were not run; never claim a result that was not observed.
 5. Do not include private datasets, personal information, credentials, or conversation logs.
 
-This draft has not yet selected a public license. Until a license is added, reuse and redistribution are not granted.
+The repository is distributed under the MIT License. Preserve notices when reusing repository material and check third-party assets separately.

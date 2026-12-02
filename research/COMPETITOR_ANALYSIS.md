@@ -18,3 +18,17 @@ This is an initial documentation-level comparison based on public official proje
 - Time/tool-call/token measurements only when the platform exposes reliable instrumentation.
 
 No comparative benchmark has been run. Public repository popularity metrics were not used as a quality proxy.
+
+## Frontend and motion focus — 2026-12-02 snapshot
+
+A small GitHub metadata snapshot covering the 13 requested repositories is stored in [`COMPETITOR_SNAPSHOT_2026-12-02.json`](COMPETITOR_SNAPSHOT_2026-12-02.json). Its totals are point-in-time; GitHub stars are not skill install counts, and the API's open-issues total may include pull requests. Several design and anti-slop skills already have large public audiences, while official and community collections are active. That makes a broad “premium UI” or generic motion-auditor clone a weak first release.
+
+The current opportunity is narrower: provide a review workflow that makes evidence boundaries explicit—source-code findings versus rendered-browser observations—and prioritizes lifecycle cleanup, reduced motion, keyboard/touch interaction, and expensive animation patterns. This repository adds a read-only GitHub Copilot agent definition for that task, plus local structural validation. It does not claim that the agent has been run in Copilot or that its findings are better than existing tools.
+
+The Agent Skills format requires a `SKILL.md` with frontmatter fields such as `name` and `description`; keep each capability independently installable and instructions concise. See the [format specification](https://agentskills.io/specification). GitHub Copilot's custom agents are configured separately with markdown files in `.github/agents/`; see [GitHub's custom agent configuration docs](https://docs.github.com/en/copilot/reference/custom-agents-configuration). Skills.sh shows aggregated installation telemetry separately from repository stars, so those metrics must not be conflated; see its [FAQ](https://skills.sh/docs/faq).
+
+### Decision
+
+- **Proceed:** source-only web motion review agent, narrowly scoped to concrete accessibility, lifecycle, responsiveness, and performance risks.
+- **Defer:** generic Three.js/GSAP skill bundles and anti-slop redesign skills until a distinct feature gap, install evidence, and runnable evaluation case are identified.
+- **Do not claim:** market leadership, client compatibility, token savings, superior quality, or demand measured by stars alone.

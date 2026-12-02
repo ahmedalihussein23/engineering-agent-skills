@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "name": "dataset-quality",
+      "description": "Profile a local CSV for schema shape, missing cells, duplicate rows, constant columns, and numeric ranges without printing example records. Use before exploratory analysis or baseline modeling when the dataset is authorized for local inspection.",
+      "path": "skills/dataset-quality",
+      "status": "prototype"
+    },
+    {
+      "name": "release-preflight",
+      "description": "Check a repository for basic release evidence such as README, tests, changelog, license, CI, and a small set of obvious credential patterns. Use before preparing a software release; interpret results as a checklist, never as a security certification.",
+      "path": "skills/release-preflight",
+      "status": "prototype"
+    },
+    {
+      "name": "repository-map",
+      "description": "Create a bounded, privacy-conscious inventory of a software repository's files, languages, and common entry points without reading or executing source files. Use when an agent needs an initial repository map before a targeted code task or review.",
+      "path": "skills/repository-map",
+      "status": "prototype"
+    }
+  ]
+}

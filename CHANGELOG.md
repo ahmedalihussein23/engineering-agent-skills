@@ -1,7 +1,7 @@
 # Changelog
 
-## Unreleased
+## 2026-12-02
 
-- Drafted three standard-format skills: repository mapping, CSV quality profiling, and release preflight.
+- Published the initial public repository with three prototype skills: repository mapping, CSV quality profiling, and release preflight.
 - Added standard-library scripts and unit tests.
-- No client compatibility testing, benchmark comparison, release, or public publication has been completed.
+- No tagged release, client compatibility testing, or benchmark comparison is claimed.

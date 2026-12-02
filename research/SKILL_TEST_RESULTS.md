@@ -5,11 +5,13 @@ Run date: 2026-12-02
 ## Executed
 
 - `python scripts/validate_skills.py` — passed.
-- `python -m unittest discover -s tests -v` — 9 tests passed.
+- `python scripts/validate_agents.py` — passed for the read-only GitHub Copilot agent definition.
+- `python scripts/build_indexes.py --check` — passed; checked-in skill and agent indexes are current.
+- `python -m unittest discover -s tests -v` — 11 tests passed, including agent metadata and generated-index consistency checks.
 - `python -m compileall -q .` — passed.
 - Repository map CLI smoke run — emitted a bounded path inventory; no source contents read and no code executed.
 - CSV profile CLI smoke run on a two-row synthetic CSV — emitted schema/numeric summaries, no row samples, no missing cells, no duplicate rows, no truncation.
-- Release preflight on this repository — README, changelog, contribution guide, security policy, MIT license, tests directory, credential-like files, and limited credential-pattern scan passed; GitHub Actions workflow remains a manual follow-up. The report states `security_certified: no`.
+- Release preflight on this repository — README, changelog, contribution guide, security policy, MIT license, tests directory, GitHub Actions workflow, credential-like files, and limited credential-pattern scan passed; report states `security_certified: no`. The report states `security_certified: no`.
 
 ## Test coverage
 
@@ -21,6 +23,8 @@ Run date: 2026-12-02
 ## Not tested
 
 - Cross-client skill discovery or execution in Codex, Claude Code, GitHub Copilot, VS Code, or other clients.
+- GitHub Actions workflow execution; workflow file is present but has not yet run on the new commit.
+- Copilot custom-agent runtime behavior; only local frontmatter and body-length checks ran.
 - Stress tests on very large repositories or high-cardinality/large CSV files.
 - Fuzzing, formal security analysis, performance benchmarks, or competitor comparisons.
 - Real Kaggle competition data or WorkTime source code.

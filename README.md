@@ -23,7 +23,13 @@ python -m unittest discover -s tests -v
 python scripts/validate_skills.py
 python skills/repository-map/scripts/repo_map.py --root .
 python skills/dataset-quality/scripts/profile_csv.py path/to/data.csv
-python skills/release-preflight/scripts/release_preflight.py --root .
+python skills/release-preflight/scripts/release_preflight.py .
+```
+
+Install the skill collection with the Agent Skills CLI:
+
+```bash
+npx skills add ahmedalihussein23/engineering-agent-skills
 ```
 
 See each skill's `SKILL.md` for supported arguments, safe-use notes, and limitations.
@@ -33,6 +39,8 @@ See each skill's `SKILL.md` for supported arguments, safe-use notes, and limitat
 The skill folders follow the open Agent Skills metadata and directory pattern. Execution and discovery have not been tested in Codex, Claude Code, GitHub Copilot, VS Code, or other specific clients; no client compatibility claim is made. No performance, token-saving, or comparative benchmark results are claimed.
 
 Functional checks are documented in [`research/SKILL_TEST_RESULTS.md`](research/SKILL_TEST_RESULTS.md).
+
+The repository also includes a read-only GitHub Copilot custom agent definition in `.github/agents/`. Its configuration format is documented by GitHub; this agent has not been run in Copilot, and its runtime compatibility is unverified.
 
 ## Contributing and security
 

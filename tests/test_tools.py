@@ -18,6 +18,8 @@ repo_map = load("repo_map", "skills/repository-map/scripts/repo_map.py")
 csv_profile = load("profile_csv", "skills/dataset-quality/scripts/profile_csv.py")
 release = load("release_preflight", "skills/release-preflight/scripts/release_preflight.py")
 skill_validator = load("validate_skills", "scripts/validate_skills.py")
+agent_validator = load("validate_agents", "scripts/validate_agents.py")
+index_builder = load("build_indexes", "scripts/build_indexes.py")
 
 
 class RepositoryMapTests(unittest.TestCase):
@@ -108,6 +110,18 @@ class ReleasePreflightTests(unittest.TestCase):
 class SkillValidationTests(unittest.TestCase):
     def test_current_skill_tree_is_valid(self):
         self.assertEqual(skill_validator.validate(ROOT), [])
+
+
+class AgentAndIndexTests(unittest.TestCase):
+    def test_current_agent_definition_is_valid(self):
+        self.assertEqual(agent_validator.validate(ROOT), [])
+
+    def test_indexes_match_current_products(self):
+        skills, agents = index_builder.build(ROOT)
+        self.assertEqual(len(skills["products"]), 3)
+        self.assertEqual([item["name"] for item in agents["products"]], ["web-motion-reviewer"])
+        self.assertEqual(json.loads((ROOT / "SKILLS_INDEX.json").read_text()), skills)
+        self.assertEqual(json.loads((ROOT / "AGENTS_INDEX.json").read_text()), agents)
 
 
 if __name__ == "__main__":
