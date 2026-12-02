@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-02",
+  "target": {
+    "skills": 350,
+    "agents": 150,
+    "total": 500
+  },
+  "verified_public_products": {
+    "skills": 4,
+    "agents": 1,
+    "total": 5
+  },
+  "remaining_target_slots": 495,
+  "source_repository": "https://github.com/ahmedalihussein23/engineering-agent-skills",
+  "catalog_url": "https://ahmedalihussein23.github.io/engineering-agent-skills/",
+  "products": [
+    {
+      "type": "skill",
+      "name": "repository-map",
+      "url": "https://github.com/ahmedalihussein23/repository-map-skill"
+    },
+    {
+      "type": "skill",
+      "name": "dataset-quality",
+      "url": "https://github.com/ahmedalihussein23/dataset-quality-skill"
+    },
+    {
+      "type": "skill",
+      "name": "release-preflight",
+      "url": "https://github.com/ahmedalihussein23/release-preflight-skill"
+    },
+    {
+      "type": "skill",
+      "name": "web-motion-source-audit",
+      "url": "https://github.com/ahmedalihussein23/web-motion-source-audit-skill"
+    },
+    {
+      "type": "agent",
+      "name": "web-motion-reviewer",
+      "url": "https://github.com/ahmedalihussein23/web-motion-reviewer-agent"
+    }
+  ],
+  "checks": {
+    "latest_quality_run": {
+      "id": 46960075019,
+      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46960075019",
+      "result": "PASS"
+    },
+    "latest_pages_run": {
+      "id": 46960075227,
+      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46960075227",
+      "result": "PASS"
+    },
+    "public_skill_cli_installs": "4 skills verified from public GitHub sources; telemetry disabled; Codex file placement checked",
+    "agent_runtimes": "NOT TESTED",
+    "skills_sh_listing": "NOT CONFIRMED",
+    "demo": {
+      "url": "https://ahmedalihussein23.github.io/engineering-agent-skills/demos/web-motion-source-audit/",
+      "status": "LIVE_AND_BROWSER_VERIFIED",
+      "desktop": "1440x900 PASS; no horizontal overflow",
+      "mobile": "390x844 PASS; no horizontal overflow",
+      "tabs": "PASS",
+      "clipboard": "stub-tested only; real clipboard not changed",
+      "scope": "synthetic CSS sample; the page does not evaluate arbitrary sites or make accessibility/performance claims"
+    }
+  },
+  "discovery": {
+    "new_products_published_this_run": 0,
+    "reason": "Research found direct, established products covering the candidate design-token audit and Three.js asset/performance spaces. No independent differentiator was established, so a duplicate was not published.",
+    "further_work": "Continue research and publish only independently useful products that pass their own quality gates."
+  },
+  "constraints": [
+    "No fake engagement or telemetry inflation.",
+    "Do not claim 500 products; only count public, verified, independently useful products."
+  ]
+}
