@@ -47,3 +47,24 @@ Do not expand into either candidate area unless a later scan finds a bounded use
 - [Google Chrome scrollytelling guidance](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md) — covers feature detection/fallbacks and motion preferences for scroll-driven animation.
 
 The potential differentiator—an isolated, non-interactive reduced-motion regression harness—was not demonstrated to be missing from the competitor's wider runtime checks. No demand evidence or controlled comparison established an unmet use case. The current static CSS source-audit Skill remains deliberately narrower and explicitly does not claim browser execution. This candidate is therefore rejected until a reproducible gap and test demonstrate a distinct benefit.
+
+
+## Additional candidates screened — 2026-12-03
+
+These are focused discovery checks, not evidence of install volume or market size. No demand figures were inferred from search ranking.
+
+### React View Transitions
+
+**Decision: do not publish a general implementation Skill.** [vercel-labs/agent-skills: react-view-transitions](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions) already documents browser support, implementation patterns, reduced-motion CSS, and framework integration. A new general Skill would duplicate its stated scope. Browser support details are time-sensitive and should be taken from current official docs when implementing.
+
+### Rive web animation
+
+**Decision: do not publish a generic Rive web Skill.** [rive-app/skills](https://github.com/rive-app/skills) is the first-party skill collection for the Rive runtime, and [stevysmith/rive-skills](https://github.com/stevysmith/rive-skills) has a Rive web Skill covering browser embedding and state-machine integration. No missing use case was demonstrated in this scan.
+
+### Arabic RTL motion and typography
+
+**Decision: do not publish a broad Arabic RTL animation Skill.** Search found [sudadom/arabic-motion-graphics-skill](https://github.com/sudadom/arabic-motion-graphics-skill), which explicitly targets Arabic-first motion graphics and RTL text animation, and [samuadda/rtl-skill](https://github.com/samuadda/rtl-skill), which includes RTL layout, typography, directional UI, and animation. These are direct overlaps. Search results alone do not establish adoption or comparative quality; no such claims are made.
+
+### Selection outcome
+
+No independent product passed the differentiation gate in this scan. Keep the current inventory at five verified public products, continue searching other frontend subdomains, and require an executable, non-overlapping test before publishing a new product.
