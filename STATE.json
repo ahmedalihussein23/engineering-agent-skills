@@ -67,12 +67,15 @@
   },
   "discovery": {
     "new_products_published_this_run": 0,
-    "reason": "Research found direct, established products covering the candidate design-token audit and Three.js asset/performance spaces. No independent differentiator was established, so a duplicate was not published.",
-    "further_work": "Continue research and publish only independently useful products that pass their own quality gates."
+    "reason": "A runtime web-motion QA candidate was screened against NahuelMosse/motion-audit (MIT CLI/library plus companion Skill) and official Playwright reduced-motion support. No distinct, tested gap was established; duplicate publication was rejected.",
+    "further_work": "Continue research and publish only independently useful products that pass their own quality gates.",
+    "competitor_review": "research/OPPORTUNITY_REVIEW_2026-12-02.md",
+    "competitor_review_commit": "cf70daf4a742a09c9881829cb6c215773440b655",
+    "next_step": "Continue with a different frontend-design or web-motion niche only when competitor research demonstrates a bounded unmet need and executable differentiator."
   },
   "constraints": [
     "No fake engagement or telemetry inflation.",
     "Do not claim 500 products; only count public, verified, independently useful products."
   ],
-  "source_commit": "9366b28a193ed0006fada46e500d867005296442"
+  "source_commit": "cf70daf4a742a09c9881829cb6c215773440b655"
 }
