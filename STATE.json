@@ -42,11 +42,6 @@
     }
   ],
   "checks": {
-    "latest_quality_run": {
-      "id": 46960075019,
-      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46960075019",
-      "result": "PASS"
-    },
     "latest_pages_run": {
       "id": 46960075227,
       "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46960075227",
@@ -63,6 +58,11 @@
       "tabs": "PASS",
       "clipboard": "stub-tested only; real clipboard not changed",
       "scope": "synthetic CSS sample; the page does not evaluate arbitrary sites or make accessibility/performance claims"
+    },
+    "last_verified_quality_run": {
+      "id": 46961008811,
+      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46961008811",
+      "result": "PASS"
     }
   },
   "discovery": {
@@ -73,5 +73,6 @@
   "constraints": [
     "No fake engagement or telemetry inflation.",
     "Do not claim 500 products; only count public, verified, independently useful products."
-  ]
+  ],
+  "source_commit": "9366b28a193ed0006fada46e500d867005296442"
 }
