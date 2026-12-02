@@ -5,6 +5,13 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+PUBLIC_SKILLS = {
+    "repository-map": ("repository-map-skill", "npx skills add ahmedalihussein23/repository-map-skill --skill repository-map --agent codex --copy --yes"),
+    "dataset-quality": ("dataset-quality-skill", "npx skills add ahmedalihussein23/dataset-quality-skill --skill dataset-quality --agent codex --copy --yes"),
+    "release-preflight": ("release-preflight-skill", "npx skills add ahmedalihussein23/release-preflight-skill --skill release-preflight --agent codex --copy --yes"),
+    "web-motion-source-audit": ("web-motion-source-audit-skill", "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes"),
+}
+PUBLIC_AGENT = "https://github.com/ahmedalihussein23/web-motion-reviewer-agent"
 
 
 def simple_frontmatter(text: str) -> dict[str, str]:
@@ -23,11 +30,22 @@ def build(root: Path = ROOT) -> tuple[dict, dict]:
     skills = []
     for manifest in sorted((root / "skills").glob("*/SKILL.md")):
         meta = simple_frontmatter(manifest.read_text(encoding="utf-8"))
-        skills.append({"name": meta.get("name", ""), "description": meta.get("description", ""), "path": manifest.parent.relative_to(root).as_posix(), "status": "prototype"})
+        name = meta.get("name", "")
+        item = {"name": name, "description": meta.get("description", ""), "path": manifest.parent.relative_to(root).as_posix(), "status": "public prototype"}
+        if name in PUBLIC_SKILLS:
+            repository, command = PUBLIC_SKILLS[name]
+            item["repository"] = f"https://github.com/ahmedalihussein23/{repository}"
+            item["install_command"] = command
+            item["verification"] = "local tests and public Agent Skills CLI install passed; client runtime untested"
+        skills.append(item)
     agents = []
     for manifest in sorted((root / ".github" / "agents").glob("*.agent.md")):
         meta = simple_frontmatter(manifest.read_text(encoding="utf-8"))
-        agents.append({"name": meta.get("name", ""), "description": meta.get("description", ""), "path": manifest.relative_to(root).as_posix(), "target": meta.get("target", ""), "tools": meta.get("tools", "")})
+        item = {"name": meta.get("name", ""), "description": meta.get("description", ""), "path": manifest.relative_to(root).as_posix(), "target": meta.get("target", ""), "tools": meta.get("tools", "")}
+        if item["name"] == "web-motion-reviewer":
+            item["repository"] = PUBLIC_AGENT
+            item["status"] = "public; format checks passed; target runtimes untested"
+        agents.append(item)
     return ({"schema_version": 1, "products": skills}, {"schema_version": 1, "products": agents})
 
 
@@ -51,3 +69,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
