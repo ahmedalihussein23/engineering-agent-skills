@@ -30,5 +30,6 @@ The Agent Skills format requires a `SKILL.md` with frontmatter fields such as `n
 ### Decision
 
 - **Proceed:** source-only web motion review agent, narrowly scoped to concrete accessibility, lifecycle, responsiveness, and performance risks.
+- **Prototype added:** a deterministic CSS source scanner for four narrowly defined patterns. Its output is a review prompt, not a defect verdict; it has fixture tests but has not been compared against competing tools or validated against browser rendering.
 - **Defer:** generic Three.js/GSAP skill bundles and anti-slop redesign skills until a distinct feature gap, install evidence, and runnable evaluation case are identified.
 - **Do not claim:** market leadership, client compatibility, token savings, superior quality, or demand measured by stars alone.
