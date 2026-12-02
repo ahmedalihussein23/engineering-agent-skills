@@ -1,0 +1,37 @@
+# Opportunity review — 2026-12-02
+
+This is a focused qualitative scan, not a statistical demand study. It records why the next candidate was not published. No adoption, install, or growth claims are made.
+
+## Candidate: design-token drift audit Skill
+
+**Decision: do not publish a duplicate.** Public projects already cover hard-coded colors, spacing drift, near-duplicate values, and token usage across CSS and component code:
+
+- [humbleteam/audit-design-tokens](https://github.com/humbleteam/audit-design-tokens) — existing skill and CLI-oriented audit for design-token drift.
+- [AILiteracyLab/Claude-Style-Audit](https://github.com/AILiteracyLab/Claude-Style-Audit) — CSS audit against a project's design system.
+- [Viger1/dsh-design](https://github.com/Viger1/dsh-design) — design-system and rendered-page audit, including token and visual consistency.
+- [stylelint-design-token-guard](https://github.com/pslowikowski-t/stylelint-design-token-guard) — existing Stylelint plugin for guarding against hard-coded values.
+
+The overlap is direct. A second generic token audit would need a demonstrable, tested differentiator before release.
+
+## Candidate: Three.js asset/performance Skill
+
+**Decision: do not publish a generic analyzer or another broad Three.js Skill.** Public offerings already cover the main candidate functions:
+
+- [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) — scene authoring, R3F and asset pipeline guidance.
+- [threeforged/threeforged](https://github.com/threeforged/threeforged) — GLB/GLTF/OBJ performance analysis and optimization workflow.
+- [glbforge/glbforge](https://github.com/glbforge/glbforge) — glTF analysis, budgets, optimization, and agent interfaces.
+- [threejs-converters](https://github.com/velkymx/threejs-converters) — conversion and asset-report tooling.
+- [three-kit](https://zkmake.github.io/three-kit/) — scene profiling and asset/runtime checks.
+
+These are direct overlaps with a generic asset-budget or performance-audit product. This scan did not establish a narrower unmet need or run comparative tests, so no superiority claim or new product was made.
+
+## Work completed instead
+
+- Added and published a real static example for the existing `web-motion-source-audit` Skill. Its report matches a local run of the bundled CLI against a synthetic fixture.
+- Verified the page at 1440×900 and 390×844; no horizontal overflow was observed. The Findings/JSON controls worked. The copy handler was stub-tested without touching the real clipboard.
+- Confirmed current central quality and Pages workflows passed.
+- Kept the example's scope explicit: it does not run Python in the browser, inspect arbitrary websites, or establish accessibility or performance.
+
+## Next selection rule
+
+Do not expand into either candidate area unless a later scan finds a bounded use case not already served, along with an executable test that demonstrates the difference.
