@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Web Motion Source Audit — Live Example</title>
+<style>
+:root{color-scheme:dark;--ink:#f4f5f7;--muted:#a7afbd;--panel:#111723;--line:#283244;--accent:#91e4c2;--amber:#ffd08a;--blue:#a8c5ff;--bg:#080d15;font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#17312e 0,transparent 36rem),var(--bg);color:var(--ink)}a{color:var(--accent)}button{font:inherit;color:inherit}.wrap{max-width:1120px;margin:auto;padding:24px clamp(18px,5vw,64px) 72px}.top{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.brand{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.top a{text-decoration:none}.eyebrow{margin:54px 0 10px;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}h1{font-size:clamp(38px,7vw,74px);line-height:.99;letter-spacing:-.055em;max-width:800px;margin:0}h1 span{color:var(--accent)}.intro{max-width:680px;color:var(--muted);font-size:18px;margin:22px 0 26px}.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:38px}.install code{background:#111723;border:1px solid var(--line);padding:11px 14px;border-radius:8px;color:#e3e9f2;overflow-wrap:anywhere}.button{border:1px solid #537765;background:#1a302a;border-radius:8px;padding:10px 14px;cursor:pointer}.button:hover{background:#244338}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:26px 0 18px}.metric{border:1px solid var(--line);background:#0d131d;padding:15px 18px;border-radius:10px}.metric strong{display:block;font-size:24px;color:var(--accent)}.metric span{font-size:13px;color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{border:1px solid var(--line);background:linear-gradient(160deg,#141c29,#0d131d);border-radius:14px;overflow:hidden}.panel-head{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line)}.panel-head h2{font-size:14px;margin:0;letter-spacing:.04em}.panel-head span{font-size:12px;color:var(--muted)}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:20px;font:13px/1.75 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dbe6f5}.code .selector{color:#a8c5ff}.code .property{color:#91e4c2}.code .value{color:#ffd08a}.checks{padding:8px 18px 18px}.finding{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}.finding:last-child{border-bottom:0}.num{display:grid;place-items:center;width:26px;height:26px;border:1px solid #53657e;border-radius:50%;font-size:12px;color:var(--blue)}.finding h3{font-size:14px;margin:0 0 4px}.finding p{font-size:13px;color:var(--muted);margin:0}.finding code{color:#e5eafa}.tabs{display:flex;gap:8px}.tab{background:transparent;border:1px solid transparent;border-radius:6px;padding:5px 9px;color:var(--muted);cursor:pointer;font-size:12px}.tab[aria-selected="true"]{border-color:#537765;background:#1a302a;color:var(--ink)}.hidden{display:none!important}.note{margin-top:20px;padding:16px 18px;border-left:3px solid var(--amber);background:#211b12;color:#e6d8c0;border-radius:0 8px 8px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:46px;padding-top:18px;color:var(--muted);font-size:13px}.foot a{margin-right:12px}@media(max-width:720px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.eyebrow{margin-top:38px}.intro{font-size:16px}.top{align-items:flex-start;flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="https://ahmedalihussein23.github.io/engineering-agent-skills/">AH / Open source</a><a href="https://github.com/ahmedalihussein23/web-motion-source-audit-skill">Skill repository ↗</a></header>
+<main>
+<p class="eyebrow">A small, reproducible static check</p>
+<h1>Web motion<br><span>source audit</span></h1>
+<p class="intro">A real run of the skill’s Python CLI against one synthetic CSS fixture. It reports patterns worth reviewing; it does not declare them bugs or measure the page in a browser.</p>
+<div class="install"><code>npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes</code><button class="button" id="copy" type="button">Copy install command</button></div>
+<section class="metrics" aria-label="Run summary"><div class="metric"><strong>1</strong><span>CSS file scanned</span></div><div class="metric"><strong>4</strong><span>heuristic review prompts</span></div><div class="metric"><strong>0</strong><span>files executed</span></div></section>
+<div class="grid">
+<section class="panel" aria-labelledby="source-title"><div class="panel-head"><h2 id="source-title">Input fixture</h2><span>demo.css · synthetic</span></div><pre class="code"><span class="selector">.card</span> {
+  <span class="property">transition</span>: <span class="value">all 250ms ease</span>;
+  <span class="property">will-change</span>: <span class="value">all</span>;
+}
+@keyframes enter {
+  from { <span class="property">top</span>: <span class="value">24px</span>; opacity: 0; }
+  to   { <span class="property">top</span>: <span class="value">0</span>; opacity: 1; }
+}
+<span class="selector">.hero</span> { animation: enter 600ms ease-out; }</pre></section>
+<section class="panel" aria-labelledby="report-title"><div class="panel-head"><h2 id="report-title">CLI report</h2><div class="tabs" role="tablist" aria-label="Report view"><button class="tab" id="findings-tab" type="button" role="tab" aria-selected="true" aria-controls="findings">Findings</button><button class="tab" id="json-tab" type="button" role="tab" aria-selected="false" aria-controls="json-report">JSON</button></div></div>
+<div id="findings" class="checks" role="tabpanel" aria-labelledby="findings-tab">
+<article class="finding"><span class="num">01</span><div><h3>layout-property-in-animation</h3><p><code>demo.css:4</code> — Keyframes animate <code>top</code>; review whether a composited alternative is suitable.</p></div></article>
+<article class="finding"><span class="num">02</span><div><h3>broad-transition</h3><p><code>demo.css:2</code> — <code>transition: all</code> may animate unintended properties.</p></div></article>
+<article class="finding"><span class="num">03</span><div><h3>will-change-all</h3><p><code>demo.css:2</code> — The broad hint merits a context-specific review.</p></div></article>
+<article class="finding"><span class="num">04</span><div><h3>missing-reduced-motion-rule</h3><p><code>demo.css:1</code> — This file has motion declarations but no matching media query.</p></div></article>
+</div><div id="json-report" class="hidden" role="tabpanel" aria-labelledby="json-tab"><pre id="report-json">{
+  "root_name": "demo_fixture",
+  "css_files_scanned": 1,
+  "findings": [
+    {"file":"demo.css","line":4,"rule":"layout-property-in-animation","message":"Keyframes assign layout-affecting property `top`; review whether a composited alternative is suitable."},
+    {"file":"demo.css","line":2,"rule":"broad-transition","message":"Broad `transition: all` can animate unintended properties; consider naming the intended properties."},
+    {"file":"demo.css","line":2,"rule":"will-change-all","message":"`will-change: all` is broad; review whether a temporary, specific hint is needed."},
+    {"file":"demo.css","line":1,"rule":"missing-reduced-motion-rule","message":"Motion declarations found but no reduced-motion media query in this CSS file; check the whole application and runtime behavior."}
+  ],
+  "execution_performed": false,
+  "browser_checks_performed": false
+}</pre></div>
+</section>
+</div>
+<p class="note"><strong>Interpret findings, don’t auto-fix them.</strong> This scanner uses a few regular-expression checks, not a full CSS parser. The fixture is synthetic. The example page does not run Python in the browser, and it does not perform accessibility, visual, performance, desktop, tablet, or mobile testing.</p>
+</main>
+<footer class="foot"><span>Re-run: <code>python skills/web-motion-source-audit/scripts/audit_motion.py docs/demos/web-motion-source-audit/demo_fixture --format json</code></span><span><a href="https://github.com/ahmedalihussein23/web-motion-source-audit-skill">Source</a><a href="https://ahmedalihussein23.github.io/engineering-agent-skills/">All projects</a></span></footer>
+</div>
+<script>
+const command='npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes';
+document.querySelector('#copy').addEventListener('click',async()=>{const button=document.querySelector('#copy');try{await navigator.clipboard.writeText(command);button.textContent='Copied'}catch{button.textContent='Copy from command above'}setTimeout(()=>button.textContent='Copy install command',1800)});
+const tabs=[document.querySelector('#findings-tab'),document.querySelector('#json-tab')];const panels=[document.querySelector('#findings'),document.querySelector('#json-report')];tabs.forEach((tab,index)=>tab.addEventListener('click',()=>{tabs.forEach((item,i)=>{item.setAttribute('aria-selected',String(i===index));panels[i].classList.toggle('hidden',i!==index)})}));
+</script>
+</body>
+</html>
