@@ -45,6 +45,15 @@
       "repository": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
       "install_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
       "verification": "24 unit tests passed; public Codex skills CLI install and installed CLI execution passed; agent runtime behavior untested"
+    },
+    {
+      "name": "design-rescue",
+      "description": "Evidence-led UI redesign workflow with a read-only CSS report and behavior-preserving repair checks.",
+      "path": "external:design-rescue-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/design-rescue-skill",
+      "install_command": "npx skills add ahmedalihussein23/design-rescue-skill",
+      "verification": "4 tests + Python 3.12 compile + public Codex install + latest GitHub Actions quality gate + Pages demo verified"
     }
   ]
 }
