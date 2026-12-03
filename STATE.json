@@ -7,11 +7,11 @@
     "total": 500
   },
   "verified_public_products": {
-    "skills": 4,
+    "skills": 15,
     "agents": 1,
-    "total": 5
+    "total": 16
   },
-  "remaining_target_slots": 495,
+  "remaining_target_slots": 484,
   "source_repository": "https://github.com/ahmedalihussein23/engineering-agent-skills",
   "catalog_url": "https://ahmedalihussein23.github.io/engineering-agent-skills/",
   "products": [
@@ -39,6 +39,90 @@
       "type": "agent",
       "name": "web-motion-reviewer",
       "url": "https://github.com/ahmedalihussein23/web-motion-reviewer-agent"
+    },
+    {
+      "type": "skill",
+      "name": "cinematic-web",
+      "category": "web-design",
+      "url": "https://github.com/ahmedalihussein23/cinematic-web-skill",
+      "release": "https://github.com/ahmedalihussein23/cinematic-web-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/cinematic-web-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/cinematic-web-skill/actions/runs/47071690393"
+    },
+    {
+      "type": "skill",
+      "name": "motion-dna",
+      "category": "web-animation",
+      "url": "https://github.com/ahmedalihussein23/motion-dna-skill",
+      "release": "https://github.com/ahmedalihussein23/motion-dna-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/motion-dna-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/motion-dna-skill/actions/runs/47072501953"
+    },
+    {
+      "type": "skill",
+      "name": "design-intelligence",
+      "category": "ui-ux",
+      "url": "https://github.com/ahmedalihussein23/design-intelligence-skill",
+      "release": "https://github.com/ahmedalihussein23/design-intelligence-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/design-intelligence-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/design-intelligence-skill/actions/runs/47071700620"
+    },
+    {
+      "type": "skill",
+      "name": "agentflow",
+      "category": "agent-workflows",
+      "url": "https://github.com/ahmedalihussein23/agentflow-skill",
+      "release": "https://github.com/ahmedalihussein23/agentflow-skill/releases/tag/v0.1.0"
+    },
+    {
+      "type": "skill",
+      "name": "token-brain",
+      "category": "context-engineering",
+      "url": "https://github.com/ahmedalihussein23/token-brain-skill",
+      "release": "https://github.com/ahmedalihussein23/token-brain-skill/releases/tag/v0.1.0"
+    },
+    {
+      "type": "skill",
+      "name": "code-intelligence",
+      "category": "static-analysis",
+      "url": "https://github.com/ahmedalihussein23/code-intelligence-skill",
+      "release": "https://github.com/ahmedalihussein23/code-intelligence-skill/releases/tag/v0.1.0"
+    },
+    {
+      "type": "skill",
+      "name": "productverse",
+      "category": "threejs",
+      "url": "https://github.com/ahmedalihussein23/productverse-skill",
+      "release": "https://github.com/ahmedalihussein23/productverse-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/productverse-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/productverse-skill/actions/runs/47072550957"
+    },
+    {
+      "type": "skill",
+      "name": "launch-motion",
+      "category": "motion-design",
+      "url": "https://github.com/ahmedalihussein23/launch-motion-skill",
+      "release": "https://github.com/ahmedalihussein23/launch-motion-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/launch-motion-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/launch-motion-skill/actions/runs/47071709607"
+    },
+    {
+      "type": "skill",
+      "name": "frontend-doctor",
+      "category": "frontend-quality",
+      "url": "https://github.com/ahmedalihussein23/frontend-doctor-skill",
+      "release": "https://github.com/ahmedalihussein23/frontend-doctor-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/frontend-doctor-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/frontend-doctor-skill/actions/runs/47072585441"
+    },
+    {
+      "type": "skill",
+      "name": "design-rescue",
+      "category": "frontend-design",
+      "url": "https://github.com/ahmedalihussein23/design-rescue-skill",
+      "release": "https://github.com/ahmedalihussein23/design-rescue-skill/releases/tag/v0.1.0",
+      "demo": "https://ahmedalihussein23.github.io/design-rescue-skill/",
+      "quality_run": "https://github.com/ahmedalihussein23/design-rescue-skill/actions/runs/47062202256"
     }
   ],
   "checks": {
@@ -47,22 +131,13 @@
       "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/46960075227",
       "result": "PASS"
     },
-    "public_skill_cli_installs": "4 skills verified from public GitHub sources; telemetry disabled; Codex file placement checked",
+    "public_skill_cli_installs": "10/10 public GitHub URLs installed successfully using npx skills add <owner/repo> -a codex -y; 1 skill found and installation completed in each temporary directory. This verifies file placement, not agent runtime execution.",
     "agent_runtimes": "NOT TESTED",
     "skills_sh_listing": {
-      "status": "NOT_LISTED_UNDER_OWNER",
-      "checked_at": "2026-12-03",
-      "repos_checked": [
-        "ahmedalihussein23/repository-map-skill",
-        "ahmedalihussein23/dataset-quality-skill",
-        "ahmedalihussein23/release-preflight-skill",
-        "ahmedalihussein23/web-motion-source-audit-skill"
-      ],
-      "result": "All four exact public search queries returned no matching result; same-name detail routes returned 404. release-preflight-skill appears under different owners; not counted as Ahmed's listing.",
-      "evidence": "research/OPPORTUNITY_REVIEW_2026-12-02.md",
-      "listing_mechanism": "Official CLI docs describe install telemetry as a leaderboard-ranking signal and allow opting out with DISABLE_TELEMETRY=1; prior installation verification opted out.",
-      "submission": "No manual submission endpoint found in the CLI documentation checked.",
-      "policy": "No additional installs were made to manufacture ranking or telemetry."
+      "status": "PARTIAL",
+      "verified_listing": "DesignRescue had direct page HTTP 200 in prior check",
+      "others": "The other nine exact listing pages returned 404 in the previous check; new install tests do not imply directory indexing.",
+      "no_artificial_installs": true
     },
     "demo": {
       "url": "https://ahmedalihussein23.github.io/engineering-agent-skills/demos/web-motion-source-audit/",
@@ -78,7 +153,44 @@
       "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/47017213125",
       "result": "PASS",
       "tested_commit": "f465ff1aded6d8f794a4ec63e5f8fb523ec28fed"
-    }
+    },
+    "top10_public_repositories": "10/10 public; verified with GitHub repository metadata on 2026-12-03",
+    "top10_releases": "10/10 v0.1.0 releases verified through GitHub Releases API on 2026-12-03",
+    "top10_pages": {
+      "status": "6/6 HTTP 200 and page content extracted",
+      "verified_at": "2026-12-03",
+      "urls": [
+        "https://ahmedalihussein23.github.io/cinematic-web-skill/",
+        "https://ahmedalihussein23.github.io/motion-dna-skill/",
+        "https://ahmedalihussein23.github.io/design-intelligence-skill/",
+        "https://ahmedalihussein23.github.io/productverse-skill/",
+        "https://ahmedalihussein23.github.io/launch-motion-skill/",
+        "https://ahmedalihussein23.github.io/frontend-doctor-skill/",
+        "https://ahmedalihussein23.github.io/design-rescue-skill/"
+      ],
+      "action_runs": [
+        "https://github.com/ahmedalihussein23/cinematic-web-skill/actions/runs/47071690393",
+        "https://github.com/ahmedalihussein23/motion-dna-skill/actions/runs/47072501953",
+        "https://github.com/ahmedalihussein23/design-intelligence-skill/actions/runs/47071700620",
+        "https://github.com/ahmedalihussein23/productverse-skill/actions/runs/47072550957",
+        "https://github.com/ahmedalihussein23/launch-motion-skill/actions/runs/47071709607",
+        "https://github.com/ahmedalihussein23/frontend-doctor-skill/actions/runs/47072585441",
+        "https://github.com/ahmedalihussein23/design-rescue-skill/actions/runs/47062202256"
+      ]
+    },
+    "repository_topics": {
+      "status": "PARTIAL_UNVERIFIED",
+      "known_saved": "design-rescue-skill, cinematic-web-skill, motion-dna-skill",
+      "remaining": "Current topics for the other seven repositories were not verified.",
+      "blocker": "gh auth status is unauthenticated; Browser Use GitHub page showed Sign in / Sign up. No topic edits were made during this session."
+    },
+    "central_catalog": {
+      "source": "https://github.com/ahmedalihussein23/engineering-agent-skills",
+      "website": "https://ahmedalihussein23.github.io/engineering-agent-skills/",
+      "source_updated": "Added nine project cards to docs/app.js and nine entries to SKILLS_INDEX.json; changed initial project count to 16.",
+      "deployment": "Source commits created; live site deployment not rechecked yet."
+    },
+    "profile_readme": "Updated and fetched back to verify public URL install statement and links to seven live demos."
   },
   "discovery": {
     "new_products_published_this_run": 0,
@@ -94,7 +206,9 @@
   },
   "constraints": [
     "No fake engagement or telemetry inflation.",
-    "Do not claim 500 products; only count public, verified, independently useful products."
+    "Do not claim 500 products; only count public, verified, independently useful products.",
+    "Do not claim all Skills.sh listings exist; only verified entries are counted.",
+    "No repo topics altered in this pass because the browser session was signed out and gh auth status failed."
   ],
   "source_commit": "95819fb8d55980cdad251a6cb9a1311ec9d1e9f1",
   "pending_publications": [
@@ -128,5 +242,6 @@
       "details": "Browser Use showed GitHub signed out. The connected GitHub tools support operations on existing repositories but expose no create-repository capability.",
       "next": "After an authenticated GitHub session is available, create the public repository, upload the tested bundle, run public installation verification, then add it to the catalog and counts."
     }
-  ]
+  ],
+  "latest_task_update": "2026-12-03: verified all 10 v0.1.0 releases; all 10 public GitHub Skills CLI installs; all six individual Pages demos return HTTP 200; updated central project cards and SKILLS_INDEX (15 skills, 16 catalog products) and profile README. Topics remain partially unverified because CLI/browser session is signed out."
 }
