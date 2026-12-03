@@ -74,10 +74,10 @@
       "scope": "synthetic CSS sample; the page does not evaluate arbitrary sites or make accessibility/performance claims"
     },
     "last_verified_quality_run": {
-      "id": 47017112997,
-      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/47017112997",
+      "id": 47017213125,
+      "url": "https://github.com/ahmedalihussein23/engineering-agent-skills/actions/runs/47017213125",
       "result": "PASS",
-      "tested_commit": "efa9cf14df4b2c95f67947d435b0bfc4a9211697"
+      "tested_commit": "f465ff1aded6d8f794a4ec63e5f8fb523ec28fed"
     }
   },
   "discovery": {
@@ -87,10 +87,10 @@
     "competitor_review": "research/COMPETITOR_SCAN_2026-12-03.md",
     "competitor_review_commit": "0a02c7002258844186f2903fac1fbc8ab4efc983",
     "next_step": "Create the independent public repo for the ready NASA POWER QC Skill when authenticated GitHub repository creation is available; then test the published install and verify its public URL before counting.",
-    "latest_checkpoint_commit": "efa9cf14df4b2c95f67947d435b0bfc4a9211697",
+    "latest_checkpoint_commit": "f465ff1aded6d8f794a4ec63e5f8fb523ec28fed",
     "locally_ready_products": 1,
     "research_completed_this_run": "Reviewed three direct frontend-motion comparators; rejected generic reduced-motion audit and generic GSAP/React Skill candidates due documented overlap. No new product counted.",
-    "publication_blocker": "Read-only browser check confirmed GitHub is signed out; /new redirects to sign-in. GitHub connector has no repository-creation operation. No credentials entered."
+    "publication_blocker": "Read-only browser check on 2026-12-03 again showed GitHub signed out; no repository creation form was accessible. GitHub connector has no repository-create operation. No credentials entered."
   },
   "constraints": [
     "No fake engagement or telemetry inflation.",
@@ -114,9 +114,10 @@
         "secrets_privacy": "PASS",
         "network_side_effect_scan": "PASS",
         "public_npx_install": "NOT_TESTED",
-        "agent_runtime": "NOT_TESTED"
+        "agent_runtime": "NOT_TESTED",
+        "offline_cli_probe": "BLOCKED: skills package not cached; npm ENOTCACHED"
       },
-      "blocker": "Browser GitHub session is signed out; current GitHub integration has no create-repository operation. No credentials or challenge were requested or bypassed.",
+      "blocker": "Browser session remains signed out; GitHub connector has no repository-create operation. The offline skills CLI probe could not run because the package is not cached (npm ENOTCACHED); online registry access was not attempted in this network-restricted environment. No credentials or challenge were requested or bypassed.",
       "counted_in_verified_total": false
     }
   ],
