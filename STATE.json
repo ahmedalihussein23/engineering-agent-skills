@@ -59,7 +59,10 @@
         "ahmedalihussein23/web-motion-source-audit-skill"
       ],
       "result": "All four exact public search queries returned no matching result; same-name detail routes returned 404. release-preflight-skill appears under different owners; not counted as Ahmed's listing.",
-      "evidence": "research/OPPORTUNITY_REVIEW_2026-12-02.md"
+      "evidence": "research/OPPORTUNITY_REVIEW_2026-12-02.md",
+      "listing_mechanism": "Official CLI docs describe install telemetry as a leaderboard-ranking signal and allow opting out with DISABLE_TELEMETRY=1; prior installation verification opted out.",
+      "submission": "No manual submission endpoint found in the CLI documentation checked.",
+      "policy": "No additional installs were made to manufacture ranking or telemetry."
     },
     "demo": {
       "url": "https://ahmedalihussein23.github.io/engineering-agent-skills/demos/web-motion-source-audit/",
@@ -82,7 +85,7 @@
     "reason": "The official skills.sh directory was checked: none of the four Ahmed-owned Skills are listed by exact search. A first-party GreenSock React Skill already covers useGSAP and cleanup, ruling out a generic GSAP-React candidate. No new product published.",
     "further_work": "Continue research and publish only independently useful products that pass their own quality gates.",
     "competitor_review": "research/OPPORTUNITY_REVIEW_2026-12-02.md",
-    "competitor_review_commit": "5fb487146e6f9f6f4763b7d4b61fb7bfd27dacbf",
+    "competitor_review_commit": "345d8dcfe00945b9143573cdc7736002177319e6",
     "next_step": "Continue searching other frontend subdomains; pursue skills.sh listing only through its documented legitimate discovery path and never by generating installs.",
     "latest_checkpoint_commit": "c815bebca30b9df375712788c8998764cf2c8a66"
   },
@@ -90,5 +93,5 @@
     "No fake engagement or telemetry inflation.",
     "Do not claim 500 products; only count public, verified, independently useful products."
   ],
-  "source_commit": "5fb487146e6f9f6f4763b7d4b61fb7bfd27dacbf"
+  "source_commit": "345d8dcfe00945b9143573cdc7736002177319e6"
 }
