@@ -86,7 +86,13 @@ const products = [
     "repo": "https://github.com/ahmedalihussein23/design-rescue-skill",
     "demo": "https://ahmedalihussein23.github.io/design-rescue-skill/",
     "install": "npx skills add ahmedalihussein23/design-rescue-skill",
-    "tags": ["agent-skills", "frontend-design", "ui-ux", "accessibility", "python"],
+    "tags": [
+      "agent-skills",
+      "frontend-design",
+      "ui-ux",
+      "accessibility",
+      "python"
+    ],
     "status": "4 tests + public Codex install + GitHub Actions + Pages demo verified"
   },
   {
@@ -105,6 +111,154 @@ const products = [
       "python"
     ],
     "status": "24 tests + public CLI installation verified"
+  },
+  {
+    "name": "cinematic-web",
+    "type": "skill",
+    "category": "web",
+    "description": "Generate story-led responsive pages with semantic HTML, motion manifests, and reduced-motion fallbacks.",
+    "repo": "https://github.com/ahmedalihussein23/cinematic-web-skill",
+    "demo": "https://ahmedalihussein23.github.io/cinematic-web-skill/",
+    "install": "npx skills add ahmedalihussein23/cinematic-web-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "frontend-design",
+      "web-design",
+      "accessibility",
+      "motion-design"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; live runtime untested"
+  },
+  {
+    "name": "motion-dna",
+    "type": "skill",
+    "category": "web",
+    "description": "Compile reviewable motion manifests into accessible CSS keyframes and reduced-motion variants.",
+    "repo": "https://github.com/ahmedalihussein23/motion-dna-skill",
+    "demo": "https://ahmedalihussein23.github.io/motion-dna-skill/",
+    "install": "npx skills add ahmedalihussein23/motion-dna-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "css-animation",
+      "accessibility",
+      "frontend"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; live runtime untested"
+  },
+  {
+    "name": "design-intelligence",
+    "type": "skill",
+    "category": "web",
+    "description": "Generate design tokens from structured briefs with computed contrast checks and RTL-ready CSS variables.",
+    "repo": "https://github.com/ahmedalihussein23/design-intelligence-skill",
+    "demo": "https://ahmedalihussein23.github.io/design-intelligence-skill/",
+    "install": "npx skills add ahmedalihussein23/design-intelligence-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "design-systems",
+      "ui-ux",
+      "accessibility",
+      "rtl"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; live runtime untested"
+  },
+  {
+    "name": "agentflow",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Validate dependency-aware agent workflows with explicit evidence, approval gates, and stopping conditions.",
+    "repo": "https://github.com/ahmedalihussein23/agentflow-skill",
+    "install": "npx skills add ahmedalihussein23/agentflow-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "workflow",
+      "developer-tools"
+    ],
+    "status": "Tests + public Codex CLI install verified; agent runtime untested"
+  },
+  {
+    "name": "token-brain",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Select task-relevant repository files under a bounded approximate character budget with conservative exclusions.",
+    "repo": "https://github.com/ahmedalihussein23/token-brain-skill",
+    "install": "npx skills add ahmedalihussein23/token-brain-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "context-engineering",
+      "token-efficiency",
+      "developer-tools"
+    ],
+    "status": "Tests + public Codex CLI install verified; savings not benchmarked"
+  },
+  {
+    "name": "code-intelligence",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Run bounded, read-only Python AST checks for selected correctness and security patterns.",
+    "repo": "https://github.com/ahmedalihussein23/code-intelligence-skill",
+    "install": "npx skills add ahmedalihussein23/code-intelligence-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "python",
+      "static-analysis",
+      "code-review",
+      "security"
+    ],
+    "status": "Tests + public Codex CLI install verified; analysis scope is limited"
+  },
+  {
+    "name": "productverse",
+    "type": "skill",
+    "category": "web",
+    "description": "Plan accessible, performance-conscious 3D product viewers and explore a procedural interactive model demo.",
+    "repo": "https://github.com/ahmedalihussein23/productverse-skill",
+    "demo": "https://ahmedalihussein23.github.io/productverse-skill/",
+    "install": "npx skills add ahmedalihussein23/productverse-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "threejs",
+      "webgl",
+      "frontend",
+      "accessibility"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; demo uses procedural placeholder models"
+  },
+  {
+    "name": "launch-motion",
+    "type": "skill",
+    "category": "web",
+    "description": "Turn a product brief into a reviewable shot list and render a local motion-graphics preview.",
+    "repo": "https://github.com/ahmedalihussein23/launch-motion-skill",
+    "demo": "https://ahmedalihussein23.github.io/launch-motion-skill/",
+    "install": "npx skills add ahmedalihussein23/launch-motion-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "motion-design",
+      "video",
+      "python",
+      "creative-tools"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; browser preview is not the local MP4 renderer"
+  },
+  {
+    "name": "frontend-doctor",
+    "type": "skill",
+    "category": "web",
+    "description": "Run reproducible frontend checks against local fixtures for responsive layout, accessibility, console errors, and performance signals.",
+    "repo": "https://github.com/ahmedalihussein23/frontend-doctor-skill",
+    "demo": "https://ahmedalihussein23.github.io/frontend-doctor-skill/",
+    "install": "npx skills add ahmedalihussein23/frontend-doctor-skill -a codex -y",
+    "tags": [
+      "agent-skills",
+      "frontend",
+      "accessibility",
+      "playwright",
+      "performance"
+    ],
+    "status": "Tests + public Codex CLI install + Pages demo verified; authored fixtures only"
   }
 ];
 const grid=document.querySelector('#projects'), search=document.querySelector('#search'), count=document.querySelector('#count');let filter='all';
