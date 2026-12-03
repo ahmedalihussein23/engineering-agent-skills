@@ -1,0 +1,394 @@
+[
+  {
+    "name": "repository-map",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Bounded, privacy-conscious file inventory for coding agents.",
+    "repo": "https://github.com/ahmedalihussein23/repository-map-skill",
+    "install": "npx skills add ahmedalihussein23/repository-map-skill --skill repository-map --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "developer-tools",
+      "repository-analysis",
+      "python"
+    ],
+    "status": "Tests + public CLI install verified"
+  },
+  {
+    "name": "dataset-quality",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Local CSV integrity profiling for reproducible ML and research workflows.",
+    "repo": "https://github.com/ahmedalihussein23/dataset-quality-skill",
+    "install": "npx skills add ahmedalihussein23/dataset-quality-skill --skill dataset-quality --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "data-quality",
+      "csv",
+      "machine-learning",
+      "python"
+    ],
+    "status": "Tests + public CLI install verified"
+  },
+  {
+    "name": "release-preflight",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Release evidence checklist and limited obvious-secret scan for software repositories.",
+    "repo": "https://github.com/ahmedalihussein23/release-preflight-skill",
+    "install": "npx skills add ahmedalihussein23/release-preflight-skill --skill release-preflight --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "release-readiness",
+      "developer-tools",
+      "python"
+    ],
+    "status": "Tests + public CLI install verified"
+  },
+  {
+    "name": "web-motion-source-audit",
+    "type": "skill",
+    "category": "web",
+    "description": "Static CSS scan for a few web-motion patterns that merit human review.",
+    "repo": "https://github.com/ahmedalihussein23/web-motion-source-audit-skill",
+    "install": "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "css",
+      "accessibility",
+      "frontend",
+      "python"
+    ],
+    "status": "Tests + public CLI install verified"
+  },
+  {
+    "name": "web-motion-reviewer",
+    "type": "agent",
+    "category": "web",
+    "description": "Read-only reviewer for frontend motion and interaction code: accessibility, performance, responsiveness, and lifecycle risks. Agent definitions are provided for Claude Code, Codex, and GitHub Copilot; target runtimes remain untested.",
+    "repo": "https://github.com/ahmedalihussein23/web-motion-reviewer-agent",
+    "install": null,
+    "tags": [
+      "web-animation",
+      "accessibility",
+      "frontend",
+      "agent"
+    ],
+    "status": "Definition formats checked; runtimes untested"
+  },
+  {
+    "name": "design-rescue",
+    "type": "skill",
+    "category": "web",
+    "description": "Evidence-led UI redesign with a read-only CSS report and behavior-preserving repair workflow.",
+    "repo": "https://github.com/ahmedalihussein23/design-rescue-skill",
+    "release": "https://github.com/ahmedalihussein23/design-rescue-skill/releases/tag/v0.1.1",
+    "install": "npx skills add ahmedalihussein23/design-rescue-skill",
+    "tags": [
+      "agent-skills",
+      "frontend-design",
+      "ui-ux",
+      "accessibility",
+      "python"
+    ],
+    "status": "5 tests + public Codex CLI install verified"
+  },
+  {
+    "name": "svg-motion-preflight",
+    "type": "skill",
+    "category": "web",
+    "description": "Offline SVG source preflight for XML, unsafe references, accessible naming, and motion cues.",
+    "repo": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
+    "install": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
+    "tags": [
+      "agent-skills",
+      "svg",
+      "web-animation",
+      "frontend",
+      "accessibility",
+      "python"
+    ],
+    "status": "24 tests + public CLI install verified"
+  },
+  {
+    "name": "CinematicWeb",
+    "type": "skill",
+    "category": "web",
+    "description": "Composable cinematic web-scene scaffolding with bounded inputs and behavior-preserving implementation guidance.",
+    "repo": "https://github.com/ahmedalihussein23/cinematic-web-skill",
+    "install": "npx skills add ahmedalihussein23/cinematic-web-skill --skill cinematic-web --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "6 tests + public Codex CLI install; browser smoke unavailable locally",
+    "release": "https://github.com/ahmedalihussein23/cinematic-web-skill/releases/tag/v0.1.1"
+  },
+  {
+    "name": "MotionDNA",
+    "type": "skill",
+    "category": "web",
+    "description": "Compile numeric motion manifests to CSS with reduced-motion handling and bounded validation.",
+    "repo": "https://github.com/ahmedalihussein23/motion-dna-skill",
+    "install": "npx skills add ahmedalihussein23/motion-dna-skill --skill motion-dna --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "7 tests + public Codex CLI install; browser smoothness not measured",
+    "release": "https://github.com/ahmedalihussein23/motion-dna-skill/releases/tag/v0.1.1"
+  },
+  {
+    "name": "DesignIntelligence",
+    "type": "skill",
+    "category": "web",
+    "description": "Generate RTL-aware CSS design tokens and explicit foreground/background contrast reports.",
+    "repo": "https://github.com/ahmedalihussein23/design-intelligence-skill",
+    "install": "npx skills add ahmedalihussein23/design-intelligence-skill --skill design-intelligence --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "9 tests + public Codex CLI install; runtime accessibility not certified",
+    "release": "https://github.com/ahmedalihussein23/design-intelligence-skill/releases/tag/v0.1.1"
+  },
+  {
+    "name": "AgentFlow",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Structured project workflow skill for planning, implementation, verification, and review.",
+    "repo": "https://github.com/ahmedalihussein23/agentflow-skill",
+    "install": "npx skills add ahmedalihussein23/agentflow-skill --skill agentflow --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "developer-tools",
+      "python"
+    ],
+    "status": "Public Codex CLI install verified; see repository for test scope"
+  },
+  {
+    "name": "TokenBrain",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Context selection and token-budget workflow guidance for coding agents.",
+    "repo": "https://github.com/ahmedalihussein23/token-brain-skill",
+    "install": "npx skills add ahmedalihussein23/token-brain-skill --skill token-brain --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "developer-tools",
+      "python"
+    ],
+    "status": "Public Codex CLI install verified; see repository for test scope"
+  },
+  {
+    "name": "CodeIntelligence",
+    "type": "skill",
+    "category": "engineering",
+    "description": "Review AI-assisted code changes for concrete correctness, testing, and safety evidence.",
+    "repo": "https://github.com/ahmedalihussein23/code-intelligence-skill",
+    "install": "npx skills add ahmedalihussein23/code-intelligence-skill --skill code-intelligence --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "developer-tools",
+      "python"
+    ],
+    "status": "Public Codex CLI install verified; see repository for test scope"
+  },
+  {
+    "name": "ProductVerse",
+    "type": "skill",
+    "category": "web",
+    "description": "Guidance for integrating reviewable interactive 3D product scenes into web interfaces.",
+    "repo": "https://github.com/ahmedalihussein23/productverse-skill",
+    "install": "npx skills add ahmedalihussein23/productverse-skill --skill productverse --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "Public Codex CLI install verified; target browser rendering not certified"
+  },
+  {
+    "name": "LaunchMotion",
+    "type": "skill",
+    "category": "web",
+    "description": "Render bounded product-launch motion graphics from declarative scene manifests.",
+    "repo": "https://github.com/ahmedalihussein23/launch-motion-skill",
+    "install": "npx skills add ahmedalihussein23/launch-motion-skill --skill launch-motion --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "6 tests including MP4/ffprobe + public Codex CLI install",
+    "release": "https://github.com/ahmedalihussein23/launch-motion-skill/releases/tag/v0.1.1"
+  },
+  {
+    "name": "FrontendDoctor",
+    "type": "skill",
+    "category": "web",
+    "description": "Run a local frontend quality preflight for responsive, accessibility, and browser-check evidence.",
+    "repo": "https://github.com/ahmedalihussein23/frontend-doctor-skill",
+    "install": "npx skills add ahmedalihussein23/frontend-doctor-skill --skill frontend-doctor --agent codex --copy --yes",
+    "tags": [
+      "agent-skills",
+      "web-animation",
+      "frontend"
+    ],
+    "status": "Public Codex CLI install verified; see repository for test scope"
+  },
+  {
+    "name": "InfinityRoute",
+    "type": "tool",
+    "category": "ai",
+    "description": "Self-hosted OpenAI-compatible gateway MVP with local routing, retry/fallback behavior, and an Ollama adapter.",
+    "repo": "https://github.com/ahmedalihussein23/infinityroute",
+    "release": "https://github.com/ahmedalihussein23/infinityroute/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 10 local tests"
+  },
+  {
+    "name": "TokenZero",
+    "type": "tool",
+    "category": "engineering",
+    "description": "Deterministic command-line filters for reducing repetitive context while preserving inspectable source output.",
+    "repo": "https://github.com/ahmedalihussein23/tokenzero",
+    "release": "https://github.com/ahmedalihussein23/tokenzero/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "developer-tools",
+      "engineering",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 4 local tests"
+  },
+  {
+    "name": "FreeModelRadar",
+    "type": "tool",
+    "category": "ai",
+    "description": "Source-linked catalog and CLI for checking model and provider information without treating context size as free quota.",
+    "repo": "https://github.com/ahmedalihussein23/free-model-radar",
+    "release": "https://github.com/ahmedalihussein23/free-model-radar/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 4 local tests"
+  },
+  {
+    "name": "ModelSwitch",
+    "type": "tool",
+    "category": "ai",
+    "description": "Rule-based model routing prototype with explicit policies and a reproducible local evaluation path.",
+    "repo": "https://github.com/ahmedalihussein23/modelswitch",
+    "release": "https://github.com/ahmedalihussein23/modelswitch/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 7 local tests"
+  },
+  {
+    "name": "MCP Studio",
+    "type": "tool",
+    "category": "ai",
+    "description": "Local MCP server inspection and testing workbench for schemas and request/response flows.",
+    "repo": "https://github.com/ahmedalihussein23/mcp-studio",
+    "release": "https://github.com/ahmedalihussein23/mcp-studio/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 4 local tests"
+  },
+  {
+    "name": "LocalMind",
+    "type": "tool",
+    "category": "ai",
+    "description": "Local-first assistant integration layer designed around Ollama and offline workflows.",
+    "repo": "https://github.com/ahmedalihussein23/localmind",
+    "release": "https://github.com/ahmedalihussein23/localmind/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 5 local tests"
+  },
+  {
+    "name": "ContextForge",
+    "type": "tool",
+    "category": "engineering",
+    "description": "Repository context selection and packing utilities with explicit scope and secret exclusions.",
+    "repo": "https://github.com/ahmedalihussein23/contextforge",
+    "release": "https://github.com/ahmedalihussein23/contextforge/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "developer-tools",
+      "engineering",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 5 local tests"
+  },
+  {
+    "name": "AgentMemory",
+    "type": "tool",
+    "category": "ai",
+    "description": "Local persistent memory prototype with searchable records and user-controlled storage.",
+    "repo": "https://github.com/ahmedalihussein23/agentmemory",
+    "release": "https://github.com/ahmedalihussein23/agentmemory/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 5 local tests"
+  },
+  {
+    "name": "RepoBrain",
+    "type": "tool",
+    "category": "engineering",
+    "description": "Local repository symbol and file index with explicit, inspectable search results.",
+    "repo": "https://github.com/ahmedalihussein23/repobrain",
+    "release": "https://github.com/ahmedalihussein23/repobrain/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "developer-tools",
+      "engineering",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 2 local tests"
+  },
+  {
+    "name": "AgentReplay",
+    "type": "tool",
+    "category": "ai",
+    "description": "JSONL event recorder and deterministic mock replay utility for inspecting agent tool-call traces.",
+    "repo": "https://github.com/ahmedalihussein23/agentreplay",
+    "release": "https://github.com/ahmedalihussein23/agentreplay/releases/tag/v0.1.0",
+    "install": null,
+    "tags": [
+      "ai-agents",
+      "ai",
+      "python"
+    ],
+    "status": "Public v0.1.0 pre-release · 5 local tests"
+  }
+]
