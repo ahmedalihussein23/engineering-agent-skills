@@ -77,6 +77,23 @@ const products = [
       "agent"
     ],
     "status": "Definition formats checked; runtimes untested"
+  },
+  {
+    "name": "svg-motion-preflight",
+    "type": "skill",
+    "category": "web",
+    "description": "Offline SVG source preflight for XML, unsafe references, accessible naming, and motion cues.",
+    "repo": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
+    "install": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
+    "tags": [
+      "agent-skills",
+      "svg",
+      "web-animation",
+      "frontend",
+      "accessibility",
+      "python"
+    ],
+    "status": "21 tests + public CLI installation verified"
   }
 ];
 const grid=document.querySelector('#projects'), search=document.querySelector('#search'), count=document.querySelector('#count');let filter='all';
