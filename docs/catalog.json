@@ -390,5 +390,53 @@
       "python"
     ],
     "status": "Public v0.1.0 pre-release · 5 local tests"
+  },
+  {
+    "name": "AI Cost Lens",
+    "type": "tool",
+    "category": "ai",
+    "description": "Local cost reports from user-supplied model rates and usage records; no provider calls or live pricing claims.",
+    "repo": "https://github.com/ahmedalihussein23/ai-cost-lens",
+    "release": "https://github.com/ahmedalihussein23/ai-cost-lens/releases/tag/v0.1.0",
+    "install": "git clone https://github.com/ahmedalihussein23/ai-cost-lens && cd ai-cost-lens && python -m pip install .",
+    "tags": [
+      "llm",
+      "cost-estimation",
+      "python",
+      "developer-tools"
+    ],
+    "status": "Public v0.1.0 pre-release; local tests and example report verified; no provider integration"
+  },
+  {
+    "name": "CodePilotX Patch Gate",
+    "type": "tool",
+    "category": "engineering",
+    "description": "Review gate for AI-generated unified diffs with path checks, non-destructive validation, and opt-in application.",
+    "repo": "https://github.com/ahmedalihussein23/codepilotx",
+    "release": "https://github.com/ahmedalihussein23/codepilotx/releases/tag/v0.1.0",
+    "install": "git clone https://github.com/ahmedalihussein23/codepilotx && cd codepilotx && python -m pip install .",
+    "tags": [
+      "git",
+      "code-review",
+      "python",
+      "developer-tools"
+    ],
+    "status": "Public v0.1.0 pre-release; 3 unit tests and disposable-repository patch application verified"
+  },
+  {
+    "name": "AgentMesh",
+    "type": "tool",
+    "category": "ai",
+    "description": "Local DAG executor for explicitly registered Python handlers with dependency checks, retries, approval gates, and recorded task outcomes.",
+    "repo": "https://github.com/ahmedalihussein23/agentmesh",
+    "release": "https://github.com/ahmedalihussein23/agentmesh/releases/tag/v0.1.0",
+    "install": "git clone https://github.com/ahmedalihussein23/agentmesh && cd agentmesh && python -m pip install .",
+    "tags": [
+      "ai-agents",
+      "workflow-engine",
+      "python",
+      "task-orchestration"
+    ],
+    "status": "Public v0.1.0 pre-release; 3 unit tests and bundled CLI workflow verified"
   }
 ]
