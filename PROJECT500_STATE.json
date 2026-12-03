@@ -40,5 +40,15 @@
     "500-product goal remains incomplete; continue with distinct ideas only after competitor research and quality gates.",
     "No live-demo browser rendering or cross-browser animation checks were performed for this source-checking skill.",
     "Agent invocation behavior was not tested in a hosted coding-agent runtime."
+  ],
+  "competitor_notes": [
+    {
+      "name": "iart-ai/web-animation-skills:svg-animation",
+      "evidence": "skills.sh showed 5.8K skill installs and 121 repository stars when checked 2026-12-03; metrics kept distinct. It teaches animation techniques, not static preflight."
+    },
+    {
+      "name": "edilec/svg-semantic-layout-auditor",
+      "evidence": "Closest direct comparator found; broader dependency-free Node.js auditor for structure, semantics, references, security, dimensions, and estimated text layout. Our product is narrower and positioned for Python-standard-library + Agent Skill/Codex workflows; no superiority claim."
+    }
   ]
 }
