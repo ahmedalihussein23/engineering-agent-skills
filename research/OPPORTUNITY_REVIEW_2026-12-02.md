@@ -109,3 +109,30 @@ A first-party [GreenSock React Skill](https://github.com/greensock/gsap-skills/t
 
 
 Official [skills.sh CLI documentation](https://www.skills.sh/docs/cli) says `npx skills add <owner/repo>` is the installation path and that opt-out-able install telemetry is used for leaderboard ranking. The prior installation checks deliberately set `DISABLE_TELEMETRY=1`; no extra installs were generated for ranking, and the docs checked did not describe a manual repository-submission endpoint. This explains why install compatibility can be verified while directory visibility remains absent. It is not a reason to simulate installs.
+
+## Candidate prepared — NASA POWER Daily JSON QC Skill (2026-12-03)
+
+**Candidate name:** nasa-power-json-qc-skill  
+**Publication status:** READY LOCALLY, NOT PUBLISHED, NOT COUNTED  
+**Direct differentiator:** audit an already-saved NASA POWER Daily Point JSON response locally before analysis. Check the API-shaped envelope, date keys and bounds, parameter-unit metadata, required variables, declared fill values, missing parameter-day records, and finite coordinates/values. The report omits raw readings and coordinates; the utility performs no network request.
+
+### Competitor and source review
+
+- [NASA POWER Daily API](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) provides daily solar/meteorological time-series responses, including JSON.
+- [NASA POWER Validate API](https://power.larc.nasa.gov/docs/services/api/validate/) compares POWER data with supported ground-based observations. This candidate does not do that physical validation; it audits local file structure/metadata.
+- [pvlib NASA POWER I/O](https://github.com/pvlib/pvlib-python/blob/main/pvlib/iotools/nasa_power.py) supports retrieving POWER data and mapping variables/units. This candidate does not retrieve or transform values; it checks a saved JSON file.
+- [ruiduobao/geoskill-nasa-power-download](https://github.com/ruiduobao/geoskill-nasa-power-download) documents NASA POWER data download and parameter metadata. [ruiduobao/geoskill-solar-energy-potential](https://github.com/ruiduobao/geoskill-solar-energy-potential) estimates PV potential. These overlap in data source but not in the proposed offline intake-QA output. No source code was copied.
+
+One read-only live Daily Point API response confirmed the observed JSON envelope, nested date keys, parameter unit metadata, LST time-standard field, and declared -999.0 fill value. The live response was not bundled; only a clearly labeled synthetic fixture is included.
+
+### Quality gate performed locally
+
+- 11 unit tests passed using synthetic API-shaped fixtures (valid response, fill values, date gaps, missing parameter, expected-unit mismatch, malformed/out-of-range dates, invalid coordinates/fill value/geometry, duplicate JSON keys, non-finite values, and API messages).
+- Python compilation and CLI smoke test passed; the synthetic fixture returned PASS.
+- Metadata/layout and secret-pattern checks passed for 14 files.
+- Runtime script contains no network, process-launch, or eval/exec APIs.
+- **Not tested:** public npx skills add installation or agent runtime compatibility.
+
+### Blocker and count treatment
+
+GitHub's browser session was signed out. The available GitHub integration exposes file/commit operations for existing repositories but no repository-create operation. No credentials or challenge were requested or bypassed. The product is not publicly reachable and is not added to the verified total. A tested source bundle is preserved separately for publication after the account session is available.
