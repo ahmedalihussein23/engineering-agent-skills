@@ -33,3 +33,22 @@ The Agent Skills format requires a `SKILL.md` with frontmatter fields such as `n
 - **Prototype added:** a deterministic CSS source scanner for four narrowly defined patterns. Its output is a review prompt, not a defect verdict; it has fixture tests but has not been compared against competing tools or validated against browser rendering.
 - **Defer:** generic Three.js/GSAP skill bundles and anti-slop redesign skills until a distinct feature gap, install evidence, and runnable evaluation case are identified.
 - **Do not claim:** market leadership, client compatibility, token savings, superior quality, or demand measured by stars alone.
+
+## 2026-12-03 — SVG Motion Preflight
+
+### Demand signal
+
+The skills.sh page for `iart-ai/web-animation-skills/svg-animation` showed 5.8K installs and 121 GitHub stars at review time (2026-12-03). These are separate listing metrics; this signals interest in SVG animation techniques, not demand for a static checker. The skill teaches SVG motion patterns rather than asset preflight.
+
+### Direct comparison
+
+`edilec/svg-semantic-layout-auditor` is the closest direct competitor found. Its README describes a dependency-free Node.js CLI with structural limits, direct `<title>`/`<desc>` and `aria-labelledby` checks, dimension/reference/security checks, and estimated text-layout checks. It is more comprehensive for general SVG auditing and should be preferred when those broader checks are needed.
+
+`svg-motion-preflight-skill` is intentionally narrower: it is an installable Agent Skill plus a Python-standard-library CLI focused on standalone animated SVG integration, including CSS/SMIL motion cues, indefinite loops, and accessibility/reduced-motion source indicators. Its practical differentiator is a no-Node Python/Codex workflow; it is not claimed to outperform the broader auditor. It passed 24 unit tests, GitHub Actions, a public `npx skills add` installation, and execution of the copied CLI.
+
+### Evidence
+
+- skills.sh listing: https://www.skills.sh/iart-ai/web-animation-skills/svg-animation
+- Direct competitor: https://github.com/edilec/svg-semantic-layout-auditor
+- Official CLI docs: https://github.com/vercel-labs/skills/blob/main/docs/commands.md
+- Published product: https://github.com/ahmedalihussein23/svg-motion-preflight-skill
