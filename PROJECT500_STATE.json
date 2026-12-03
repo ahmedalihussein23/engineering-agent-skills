@@ -33,27 +33,38 @@
       "local_cli_install": "PASS: Codex copy mode",
       "public_cli_install": "PASS: installed 1 skill to temporary Codex scope",
       "github_actions": "PASS: latest quality gate run",
-      "pages_deployment": "PASS: Pages workflow run 47049712489",
-      "browser_demo": "PASS: deployed; Before/After toggle and link behavior observed",
+      "pages_deployment": "PASS: workflow run 47049712489",
+      "browser_demo": "PASS: deployed; Before/After toggle and anchor interaction observed",
       "mobile_viewport": "NOT TESTED",
       "chat_agent_runtime": "NOT TESTED"
     },
-    "differentiator": "Narrow, read-only CSS evidence report paired with a route/interaction preservation protocol; no competitor superiority claim.",
+    "differentiator": "Narrow, read-only CSS evidence report paired with a route/interaction preservation protocol; not a competitor-replacement claim.",
     "publication": "PUBLIC AND VERIFIED"
   },
   "blockers": [
-    "The ten-product mission is still in progress; DesignRescue is the first completed product from the requested ten.",
-    "No mobile-sized browser viewport run or head-to-head design-quality benchmark was performed.",
-    "Skills.sh listing status is not verified; the public CLI install was tested once and no repeated installs were made."
+    "The 10-product mission is in progress; only DesignRescue has been completed from the requested ten.",
+    "No mobile-sized browser viewport run was available in the current test path.",
+    "No head-to-head visual quality or token benchmark was performed.",
+    "Skills.sh listing/index status has not been verified; test install was done once and no repeated installs were made."
   ],
   "competitor_notes": [
     {
-      "name": "iart-ai/web-animation-skills:svg-animation",
-      "evidence": "skills.sh showed 5.8K skill installs and 121 repository stars when checked 2026-12-03; metrics kept distinct. It teaches animation techniques, not static preflight."
+      "name": "heydamir/unslop",
+      "evidence": "Public skill file reviewed 2026-12-03: focuses on AI-looking UI, follows existing product identity, and describes ordered fixes; it includes a snapshot workflow. DesignRescue adds a different narrow combination of static CSS evidence and explicit behavior checks. No claim that Unslop lacks these in its broader usage."
     },
     {
-      "name": "edilec/svg-semantic-layout-auditor",
-      "evidence": "Closest direct comparator found; broader dependency-free Node.js auditor for structure, semantics, references, security, dimensions, and estimated text layout. Our product is narrower and positioned for Python-standard-library + Agent Skill/Codex workflows; no superiority claim."
+      "name": "pbakaus/impeccable",
+      "evidence": "Public skill/README reviewed 2026-12-03: broad frontend design/audit/polish/motion/documentation vocabulary and scripts. DesignRescue is narrower, with a read-only standard-library report and preservation gates; no breadth or visual superiority claim."
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "evidence": "Included as a design-oriented direct competitor; only high-level public positioning checked. No quantitative comparison."
     }
-  ]
+  ],
+  "catalog_quality": {
+    "latest_run_id": 47050778911,
+    "status": "PASS",
+    "details": "Updated deterministic index generator and its unit test to include the two independently published skills; 13 central repository unit tests passed locally."
+  },
+  "next_product": "cinematic-web-skill"
 }
