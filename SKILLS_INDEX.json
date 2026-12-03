@@ -36,6 +36,15 @@
       "repository": "https://github.com/ahmedalihussein23/web-motion-source-audit-skill",
       "install_command": "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes",
       "verification": "local tests and public Agent Skills CLI install passed; client runtime untested"
+    },
+    {
+      "name": "svg-motion-preflight",
+      "description": "Run an offline, bounded preflight on standalone animated SVG source: check XML, unsafe elements and references, IDs, viewBox, accessible naming, and reduced-motion cues without executing or fetching assets.",
+      "path": "skills/svg-motion-preflight",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
+      "install_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
+      "verification": "21 unit tests passed; public Codex skills CLI install and installed CLI execution passed; agent runtime behavior untested"
     }
   ]
 }
