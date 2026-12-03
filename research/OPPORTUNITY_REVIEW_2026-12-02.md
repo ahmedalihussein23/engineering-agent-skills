@@ -90,3 +90,19 @@ No independent product passed the differentiation gate in this scan. Keep the cu
 **Decision: do not publish a generic solar-layout optimizer or NASA POWER analysis Skill from this scan.** Search surfaced existing implementations including [funkybooboo/sunfarm](https://github.com/funkybooboo/sunfarm), [AppGambitStudio/solar-panel-sim](https://github.com/AppGambitStudio/solar-panel-sim), and [juliagsch/SunPlace](https://github.com/juliagsch/SunPlace), plus NASA POWER and solar-potential Skills in public skill repositories. These establish functional overlap, but this brief search did not assess their accuracy, licenses, or adoption. It also did not identify a specific gap that could be tested, so no replacement was started.
 
 These screens are qualitative discovery only. No star, install, or user-demand statistics were used to rank them.
+
+
+## Ecosystem index check — 2026-12-03
+
+Checked the official public skills.sh search and same-name detail routes for the four published Skills:
+
+| Requested repository | Exact search | Detail route | Result |
+|---|---|---|---|
+| `ahmedalihussein23/repository-map-skill` | [Search](https://www.skills.sh/search?q=ahmedalihussein23%2Frepository-map-skill) | [Detail](https://www.skills.sh/ahmedalihussein23/repository-map-skill/repository-map-skill) | No search result; detail route 404 |
+| `ahmedalihussein23/dataset-quality-skill` | [Search](https://www.skills.sh/search?q=ahmedalihussein23%2Fdataset-quality-skill) | [Detail](https://www.skills.sh/ahmedalihussein23/dataset-quality-skill/dataset-quality-skill) | No search result; detail route 404 |
+| `ahmedalihussein23/release-preflight-skill` | [Search](https://www.skills.sh/search?q=ahmedalihussein23%2Frelease-preflight-skill) | [Detail](https://www.skills.sh/ahmedalihussein23/release-preflight-skill/release-preflight-skill) | No result under this owner; detail route 404 |
+| `ahmedalihussein23/web-motion-source-audit-skill` | [Search](https://www.skills.sh/search?q=ahmedalihussein23%2Fweb-motion-source-audit-skill) | [Detail](https://www.skills.sh/ahmedalihussein23/web-motion-source-audit-skill/web-motion-source-audit-skill) | No search result; detail route 404 |
+
+The name `release-preflight-skill` does appear under other owners' repositories ([windowswidget](https://www.skills.sh/fabioc-aloha/windowswidget/release-preflight-skill), [lithium](https://www.skills.sh/fabioc-aloha/lithium/release-preflight-skill)); those are not Ahmed's repository. “No result” is only the status of these public directory queries at the checked time, not a claim that the GitHub projects are unavailable.
+
+A first-party [GreenSock React Skill](https://github.com/greensock/gsap-skills/tree/main/skills/gsap-react) is separately visible on [skills.sh](https://www.skills.sh/greensock/gsap-skills/gsap-react) and covers `useGSAP`, React integration, and animation cleanup. This further rules out a generic GSAP-React Skill as a distinct next product. No install was repeated to avoid generating directory telemetry.
