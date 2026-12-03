@@ -93,7 +93,7 @@ const products = [
       "accessibility",
       "python"
     ],
-    "status": "21 tests + public CLI installation verified"
+    "status": "24 tests + public CLI installation verified"
   }
 ];
 const grid=document.querySelector('#projects'), search=document.querySelector('#search'), count=document.querySelector('#count');let filter='all';
