@@ -79,6 +79,17 @@ const products = [
     "status": "Definition formats checked; runtimes untested"
   },
   {
+    "name": "design-rescue",
+    "type": "skill",
+    "category": "web",
+    "description": "Evidence-led UI redesign with a read-only CSS report and behavior-preserving repair workflow.",
+    "repo": "https://github.com/ahmedalihussein23/design-rescue-skill",
+    "demo": "https://ahmedalihussein23.github.io/design-rescue-skill/",
+    "install": "npx skills add ahmedalihussein23/design-rescue-skill",
+    "tags": ["agent-skills", "frontend-design", "ui-ux", "accessibility", "python"],
+    "status": "4 tests + public Codex install + GitHub Actions + Pages demo verified"
+  },
+  {
     "name": "svg-motion-preflight",
     "type": "skill",
     "category": "web",
