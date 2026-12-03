@@ -123,6 +123,12 @@
       "release": "https://github.com/ahmedalihussein23/design-rescue-skill/releases/tag/v0.1.0",
       "demo": "https://ahmedalihussein23.github.io/design-rescue-skill/",
       "quality_run": "https://github.com/ahmedalihussein23/design-rescue-skill/actions/runs/47062202256"
+    },
+    {
+      "type": "skill",
+      "name": "svg-motion-preflight",
+      "category": "web",
+      "url": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill"
     }
   ],
   "checks": {
