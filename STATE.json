@@ -49,7 +49,18 @@
     },
     "public_skill_cli_installs": "4 skills verified from public GitHub sources; telemetry disabled; Codex file placement checked",
     "agent_runtimes": "NOT TESTED",
-    "skills_sh_listing": "NOT CONFIRMED",
+    "skills_sh_listing": {
+      "status": "NOT_LISTED_UNDER_OWNER",
+      "checked_at": "2026-12-03",
+      "repos_checked": [
+        "ahmedalihussein23/repository-map-skill",
+        "ahmedalihussein23/dataset-quality-skill",
+        "ahmedalihussein23/release-preflight-skill",
+        "ahmedalihussein23/web-motion-source-audit-skill"
+      ],
+      "result": "All four exact public search queries returned no matching result; same-name detail routes returned 404. release-preflight-skill appears under different owners; not counted as Ahmed's listing.",
+      "evidence": "research/OPPORTUNITY_REVIEW_2026-12-02.md"
+    },
     "demo": {
       "url": "https://ahmedalihussein23.github.io/engineering-agent-skills/demos/web-motion-source-audit/",
       "status": "LIVE_AND_BROWSER_VERIFIED",
@@ -68,16 +79,16 @@
   },
   "discovery": {
     "new_products_published_this_run": 0,
-    "reason": "Screened React View Transitions, Rive, Arabic RTL motion, Lenis/GSAP, Figma motion-to-code, WebXR, solar layout, and NASA POWER analysis. Existing products overlap several areas; the solar candidate lacked a tested differentiator. No product published.",
+    "reason": "The official skills.sh directory was checked: none of the four Ahmed-owned Skills are listed by exact search. A first-party GreenSock React Skill already covers useGSAP and cleanup, ruling out a generic GSAP-React candidate. No new product published.",
     "further_work": "Continue research and publish only independently useful products that pass their own quality gates.",
     "competitor_review": "research/OPPORTUNITY_REVIEW_2026-12-02.md",
-    "competitor_review_commit": "ef128d51b7d7db82f6045879010ede515f482b3f",
-    "next_step": "Continue market discovery; broaden beyond repeated generic design skills and select a bounded niche with a reproducible differentiator before implementation.",
+    "competitor_review_commit": "5fb487146e6f9f6f4763b7d4b61fb7bfd27dacbf",
+    "next_step": "Continue searching other frontend subdomains; pursue skills.sh listing only through its documented legitimate discovery path and never by generating installs.",
     "latest_checkpoint_commit": "c815bebca30b9df375712788c8998764cf2c8a66"
   },
   "constraints": [
     "No fake engagement or telemetry inflation.",
     "Do not claim 500 products; only count public, verified, independently useful products."
   ],
-  "source_commit": "ef128d51b7d7db82f6045879010ede515f482b3f"
+  "source_commit": "5fb487146e6f9f6f4763b7d4b61fb7bfd27dacbf"
 }
