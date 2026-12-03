@@ -44,7 +44,7 @@
       "status": "public prototype",
       "repository": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
       "install_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
-      "verification": "21 unit tests passed; public Codex skills CLI install and installed CLI execution passed; agent runtime behavior untested"
+      "verification": "24 unit tests passed; public Codex skills CLI install and installed CLI execution passed; agent runtime behavior untested"
     }
   ]
 }
