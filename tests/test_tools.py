@@ -119,7 +119,11 @@ class AgentAndIndexTests(unittest.TestCase):
 
     def test_indexes_match_current_products(self):
         skills, agents = index_builder.build(ROOT)
-        self.assertEqual(len(skills["products"]), 4)
+        self.assertEqual(len(skills["products"]), 6)
+        self.assertEqual(
+            [item["name"] for item in skills["products"] if item["path"].startswith("external:")],
+            ["design-rescue", "svg-motion-preflight"],
+        )
         self.assertEqual([item["name"] for item in agents["products"]], ["web-motion-reviewer"])
         self.assertEqual(json.loads((ROOT / "SKILLS_INDEX.json").read_text()), skills)
         self.assertEqual(json.loads((ROOT / "AGENTS_INDEX.json").read_text()), agents)
