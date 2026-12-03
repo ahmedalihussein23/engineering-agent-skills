@@ -52,6 +52,93 @@
       "repository": "https://github.com/ahmedalihussein23/web-motion-source-audit-skill",
       "install_command": "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes",
       "verification": "local tests and public Agent Skills CLI install passed; client runtime untested"
+    },
+    {
+      "name": "cinematic-web",
+      "description": "Story-led responsive page generation with semantic output and reduced-motion fallbacks.",
+      "path": "external:cinematic-web-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/cinematic-web-skill",
+      "install_command": "npx skills add ahmedalihussein23/cinematic-web-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/cinematic-web-skill/"
+    },
+    {
+      "name": "motion-dna",
+      "description": "Compile reviewable motion manifests to CSS with accessible reduced-motion behavior.",
+      "path": "external:motion-dna-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/motion-dna-skill",
+      "install_command": "npx skills add ahmedalihussein23/motion-dna-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/motion-dna-skill/"
+    },
+    {
+      "name": "design-intelligence",
+      "description": "Generate design tokens with computed contrast checks and RTL-ready CSS variables.",
+      "path": "external:design-intelligence-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/design-intelligence-skill",
+      "install_command": "npx skills add ahmedalihussein23/design-intelligence-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/design-intelligence-skill/"
+    },
+    {
+      "name": "agentflow",
+      "description": "Validate dependency-aware agent workflows with evidence and approval gates.",
+      "path": "external:agentflow-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/agentflow-skill",
+      "install_command": "npx skills add ahmedalihussein23/agentflow-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested"
+    },
+    {
+      "name": "token-brain",
+      "description": "Bounded, privacy-conscious repository file selection under an approximate character budget.",
+      "path": "external:token-brain-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/token-brain-skill",
+      "install_command": "npx skills add ahmedalihussein23/token-brain-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested"
+    },
+    {
+      "name": "code-intelligence",
+      "description": "Read-only Python AST checks for selected correctness and security patterns.",
+      "path": "external:code-intelligence-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/code-intelligence-skill",
+      "install_command": "npx skills add ahmedalihussein23/code-intelligence-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested"
+    },
+    {
+      "name": "productverse",
+      "description": "Plan accessible 3D product viewers and inspect a procedural browser demo.",
+      "path": "external:productverse-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/productverse-skill",
+      "install_command": "npx skills add ahmedalihussein23/productverse-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/productverse-skill/"
+    },
+    {
+      "name": "launch-motion",
+      "description": "Build product-video shot lists and render local motion-graphics previews.",
+      "path": "external:launch-motion-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/launch-motion-skill",
+      "install_command": "npx skills add ahmedalihussein23/launch-motion-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/launch-motion-skill/"
+    },
+    {
+      "name": "frontend-doctor",
+      "description": "Reproducible frontend checks using local fixtures and browser automation.",
+      "path": "external:frontend-doctor-skill",
+      "status": "public prototype",
+      "repository": "https://github.com/ahmedalihussein23/frontend-doctor-skill",
+      "install_command": "npx skills add ahmedalihussein23/frontend-doctor-skill -a codex -y",
+      "verification": "public Codex Skills CLI install passed; package tests passed; agent runtime untested; GitHub Pages demo returned HTTP 200",
+      "demo": "https://ahmedalihussein23.github.io/frontend-doctor-skill/"
     }
   ]
 }
