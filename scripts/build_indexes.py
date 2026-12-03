@@ -11,6 +11,28 @@ PUBLIC_SKILLS = {
     "release-preflight": ("release-preflight-skill", "npx skills add ahmedalihussein23/release-preflight-skill --skill release-preflight --agent codex --copy --yes"),
     "web-motion-source-audit": ("web-motion-source-audit-skill", "npx skills add ahmedalihussein23/web-motion-source-audit-skill --skill web-motion-source-audit --agent codex --copy --yes"),
 }
+# Independently published skills that intentionally live outside this catalog
+# repository. Keep their metadata here so the generated index remains
+# reproducible and the central catalog does not silently drop verified public
+# products on the next build.
+EXTERNAL_PUBLIC_SKILLS = [
+    {
+        "name": "design-rescue",
+        "description": "Evidence-led UI redesign workflow with a read-only CSS report and behavior-preserving repair checks.",
+        "path": "external:design-rescue-skill",
+        "repository": "https://github.com/ahmedalihussein23/design-rescue-skill",
+        "install_command": "npx skills add ahmedalihussein23/design-rescue-skill",
+        "verification": "4 tests, Python 3.12 compile, public Codex CLI install, GitHub Actions quality gate, and Pages demo verified; mobile and runtime behavior untested",
+    },
+    {
+        "name": "svg-motion-preflight",
+        "description": "Run an offline, bounded preflight on standalone animated SVG source: check XML, unsafe elements and references, IDs, viewBox, accessible naming, and reduced-motion cues without executing or fetching assets.",
+        "path": "external:svg-motion-preflight-skill",
+        "repository": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
+        "install_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight --agent codex --copy --yes",
+        "verification": "24 unit tests passed; public Codex skills CLI install and installed CLI execution passed; agent runtime behavior untested",
+    },
+]
 PUBLIC_AGENT = "https://github.com/ahmedalihussein23/web-motion-reviewer-agent"
 
 
@@ -38,6 +60,8 @@ def build(root: Path = ROOT) -> tuple[dict, dict]:
             item["install_command"] = command
             item["verification"] = "local tests and public Agent Skills CLI install passed; client runtime untested"
         skills.append(item)
+    skills.extend(EXTERNAL_PUBLIC_SKILLS)
+    skills.sort(key=lambda item: item["name"])
     agents = []
     for manifest in sorted((root / ".github" / "agents").glob("*.agent.md")):
         meta = simple_frontmatter(manifest.read_text(encoding="utf-8"))
@@ -69,4 +93,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
