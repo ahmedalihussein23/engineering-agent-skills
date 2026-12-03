@@ -25,7 +25,7 @@
     "license": "MIT",
     "installation_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
     "tests": {
-      "unit": "PASS: 21 tests",
+      "unit": "PASS: 24 tests",
       "compile": "PASS",
       "privacy_secret_scan": "PASS",
       "public_cli_install": "PASS",
