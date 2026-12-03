@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-03",
+  "owner": "ahmedalihussein23",
+  "targets": {
+    "skills": 350,
+    "agents": 150,
+    "total": 500
+  },
+  "verified_public_counts": {
+    "skills": 5,
+    "agents": 1,
+    "total": 6,
+    "remaining": {
+      "skills": 345,
+      "agents": 149,
+      "total": 494
+    }
+  },
+  "new_product": {
+    "name": "svg-motion-preflight",
+    "type": "skill",
+    "category": "web-motion/svg",
+    "repository_url": "https://github.com/ahmedalihussein23/svg-motion-preflight-skill",
+    "license": "MIT",
+    "installation_command": "npx skills add ahmedalihussein23/svg-motion-preflight-skill --skill svg-motion-preflight -a codex --copy -y",
+    "tests": {
+      "unit": "PASS: 21 tests",
+      "compile": "PASS",
+      "privacy_secret_scan": "PASS",
+      "public_cli_install": "PASS",
+      "installed_cli_sample": "PASS: 2 files, 0 errors, 5 warnings expected from fixtures",
+      "agent_runtime": "NOT TESTED",
+      "github_actions": "NOT VERIFIED"
+    },
+    "differentiator": "Offline, bounded static preflight for exported standalone animated SVG source; complements SVG animation generation skills.",
+    "publication": "PUBLIC AND VERIFIED"
+  },
+  "blockers": [
+    "500-product goal remains incomplete; continue with distinct ideas only after competitor research and quality gates.",
+    "No live-demo browser rendering or cross-browser animation checks were performed for this source-checking skill.",
+    "Agent invocation behavior was not tested in a hosted coding-agent runtime."
+  ]
+}
